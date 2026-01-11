@@ -1,0 +1,2334 @@
+﻿================================================================================
+EXCEL FILE ANALYSIS: 2024-2025 NCAAB Box Score Team Stats
+================================================================================
+
+Total Sheets Found: 10
+Sheet Names: ['2024-25-NCAAB-TEAM', '-1 to -6.5', '-7 to -12.5', 'o144.5 and lower', 'o145 and higher', 'o158 and higher', '-1 to -5.5 o158 or higher', '2024-25-NCAAB-TEAM (3)', 'CONVERT DATE FORMAT', 'METADATA']
+
+
+================================================================================
+SHEET #1: 2024-25-NCAAB-TEAM
+================================================================================
+
+Dimensions: 12588 rows ╫ 57 columns
+
+Column Names (57 total):
+  - BIGDATABALL
+DATASET
+  - GAME-ID
+  - DATE
+  - TEAM
+  - F
+  - OPENING TOTAL
+  - CLOSING SPREAD
+  - CLOSING TOTAL
+  - CLOSING
+MONEYLINE
+  - PROJ TEAM TOTAL (CLOSE)
+  - Team W/L (1/0)
+  - Team Over/Under Proj Team Total (1/0)
+  - Team ML + Opp Team Over Win/Loss (1/0)
+  - Unnamed: 13
+  - Unnamed: 14
+  - Unnamed: 15
+  - Unnamed: 16
+  - Unnamed: 17
+  - Unnamed: 18
+  - Unnamed: 19
+  - Unnamed: 20
+  - Unnamed: 21
+  - Unnamed: 22
+  - Unnamed: 23
+  - Unnamed: 24
+  - Unnamed: 25
+  - Fav Wins/Dog over
+  - Dog Wins/Fav over
+  - Unnamed: 28
+  - Unnamed: 29
+  - Unnamed: 30
+  - Unnamed: 31
+  - Unnamed: 32
+  - Unnamed: 33
+  - Unnamed: 34
+  - Unnamed: 35
+  - Unnamed: 36
+  - Unnamed: 37
+  - Unnamed: 38
+  - Clean K (W/L)
+  - Clean L (o/u)
+  - Unnamed: 41
+  - Unnamed: 42
+  - Unnamed: 43
+  - r=
+  - N=
+  - N2(games)=
+  - Unnamed: 47
+  - Unnamed: 48
+  - Unnamed: 49
+  - Unnamed: 50
+  - Unnamed: 51
+  - Unnamed: 52
+  - Unnamed: 53
+  - Unnamed: 54
+  - Unnamed: 55
+  - Unnamed: 56
+
+Data Types:
+  BIGDATABALL
+DATASET: object
+  GAME-ID: int64
+  DATE: datetime64[ns]
+  TEAM: object
+  F: int64
+  OPENING TOTAL: float64
+  CLOSING SPREAD: float64
+  CLOSING TOTAL: float64
+  CLOSING
+MONEYLINE: object
+  PROJ TEAM TOTAL (CLOSE): float64
+  Team W/L (1/0): int64
+  Team Over/Under Proj Team Total (1/0): float64
+  Team ML + Opp Team Over Win/Loss (1/0): float64
+  Unnamed: 13: float64
+  Unnamed: 14: float64
+  Unnamed: 15: float64
+  Unnamed: 16: float64
+  Unnamed: 17: float64
+  Unnamed: 18: float64
+  Unnamed: 19: float64
+  Unnamed: 20: float64
+  Unnamed: 21: float64
+  Unnamed: 22: float64
+  Unnamed: 23: float64
+  Unnamed: 24: float64
+  Unnamed: 25: float64
+  Fav Wins/Dog over: float64
+  Dog Wins/Fav over: float64
+  Unnamed: 28: float64
+  Unnamed: 29: float64
+  Unnamed: 30: float64
+  Unnamed: 31: float64
+  Unnamed: 32: float64
+  Unnamed: 33: float64
+  Unnamed: 34: float64
+  Unnamed: 35: float64
+  Unnamed: 36: float64
+  Unnamed: 37: float64
+  Unnamed: 38: float64
+  Clean K (W/L): float64
+  Clean L (o/u): float64
+  Unnamed: 41: float64
+  Unnamed: 42: float64
+  Unnamed: 43: float64
+  r=: float64
+  N=: float64
+  N2(games)=: float64
+  Unnamed: 47: float64
+  Unnamed: 48: float64
+  Unnamed: 49: object
+  Unnamed: 50: object
+  Unnamed: 51: object
+  Unnamed: 52: float64
+  Unnamed: 53: object
+  Unnamed: 54: object
+  Unnamed: 55: object
+  Unnamed: 56: float64
+
+First 5 Rows Preview:
+             BIGDATABALL\nDATASET    GAME-ID       DATE                    TEAM    F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Fav Wins/Dog over  Dog Wins/Fav over  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43        r=       N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53   Unnamed: 54   Unnamed: 55  Unnamed: 56
+0  NCAAB 2024-2025 Regular Season  401706962 2024-11-04            Howard Bison   57          152.5            28.5          156.5              +2200                     64.0               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN          NaN  0.279891  11526.0      5763.0          NaN          NaN         NaN  AN=1 (WIN)  AN=0(LOSS)          NaN         NaN  AN=1 (WIN) %  AN=0(LOSS) %          NaN
+1  NCAAB 2024-2025 Regular Season  401706962 2024-11-04         Kansas Jayhawks   87          152.5           -28.5          156.5              -8000                     92.5               1                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            0.0          NaN          NaN          NaN       NaN      NaN         NaN          NaN          NaN        OVER        3698        2085          NaN      OVER %       0.32084      0.180895        176.0
+2  NCAAB 2024-2025 Regular Season  401719228 2024-11-04  UNC Asheville Bulldogs   54          162.5            28.5          163.5              +3000                     67.5               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN          NaN       NaN      NaN         NaN          NaN          NaN       UNDER        2065        3678          NaN     UNDER %       0.17916      0.319105          NaN
+3  NCAAB 2024-2025 Regular Season  401719228 2024-11-04    Alabama Crimson Tide  110          162.5           -28.5          163.5             -10000                     96.0               1                                    1.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            1.0          NaN          NaN          NaN       NaN      NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+4  NCAAB 2024-2025 Regular Season  401706926 2024-11-04    Jackson State Tigers   40          136.5            36.5          136.5              +2000                     50.0               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN          NaN       NaN      NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+
+Last 5 Rows Preview:
+           BIGDATABALL\nDATASET    GAME-ID       DATE                  TEAM   F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Fav Wins/Dog over  Dog Wins/Fav over  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43  r=  N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53 Unnamed: 54 Unnamed: 55  Unnamed: 56
+12583  NCAAB 2025 March Madness  401746080 2025-04-05      Duke Blue Devils  67          136.5            -4.5          137.5               -258                    71.00               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+12584            NCAAB 2025 NIT  401758636 2025-04-06  Nebraska Cornhuskers  77          158.5            -3.5          160.5               -192                    82.00               1                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            0.0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+12585            NCAAB 2025 NIT  401758636 2025-04-06           UCF Knights  66          158.5             3.5          160.5               +160                    78.50               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+12586  NCAAB 2025 March Madness  401746082 2025-04-07        Florida Gators  65          140.5            -1.0          140.5               -118                    70.75               1                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            0.0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+12587  NCAAB 2025 March Madness  401746082 2025-04-07       Houston Cougars  63          140.5             1.0          140.5               -102                    69.75               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+
+Basic Statistics:
+            GAME-ID                           DATE             F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Fav Wins/Dog over  Dog Wins/Fav over  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43        r=       N=  N2(games)=  Unnamed: 47  Unnamed: 48  Unnamed: 52  Unnamed: 56
+count  1.258800e+04                          12588  12588.000000   10890.000000    11524.000000   11525.000000             11526.000000     12588.00000                           11526.000000                            11516.000000          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0                0.0                0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0   11526.000000   11526.000000          0.0          0.0          0.0  1.000000      1.0         1.0          0.0          0.0          0.0          1.0
+mean   4.017199e+08  2025-01-08 04:38:12.469018112     73.171036     145.870615        0.001475     144.960000                72.466814         0.50000                               0.501735                                0.180792          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500000       0.501735          NaN          NaN          NaN  0.279891  11526.0      5763.0          NaN          NaN          NaN        176.0
+min    4.017002e+08            2024-11-04 00:00:00     19.000000     -17.500000      -49.500000     116.500000                 0.000000         0.00000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN          NaN  0.279891  11526.0      5763.0          NaN          NaN          NaN        176.0
+25%    4.017144e+08            2024-12-02 00:00:00     64.000000     139.500000       -6.500000     139.000000                68.000000         0.00000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN          NaN  0.279891  11526.0      5763.0          NaN          NaN          NaN        176.0
+50%    4.017211e+08            2025-01-11 00:00:00     73.000000     145.500000        1.000000     144.500000                72.000000         0.50000                               1.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500000       1.000000          NaN          NaN          NaN  0.279891  11526.0      5763.0          NaN          NaN          NaN        176.0
+75%    4.017248e+08            2025-02-12 00:00:00     81.000000     150.500000        6.500000     150.500000                76.750000         1.00000                               1.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN          NaN  0.279891  11526.0      5763.0          NaN          NaN          NaN        176.0
+max    4.017601e+08            2025-04-07 00:00:00    143.000000     238.500000       49.500000     181.500000               102.000000         1.00000                               1.000000                                1.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN          NaN  0.279891  11526.0      5763.0          NaN          NaN          NaN        176.0
+std    1.042494e+04                            NaN     13.486293      15.221034       10.798153       8.865369                 7.050019         0.50002                               0.500019                                0.384862          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN                NaN                NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500022       0.500019          NaN          NaN          NaN       NaN      NaN         NaN          NaN          NaN          NaN          NaN
+
+Missing Values:
+OPENING TOTAL                              1698
+CLOSING SPREAD                             1064
+CLOSING TOTAL                              1063
+CLOSING\nMONEYLINE                          307
+PROJ TEAM TOTAL (CLOSE)                    1062
+Team Over/Under Proj Team Total (1/0)      1062
+Team ML + Opp Team Over Win/Loss (1/0)     1072
+Unnamed: 13                               12588
+Unnamed: 14                               12588
+Unnamed: 15                               12588
+Unnamed: 16                               12588
+Unnamed: 17                               12588
+Unnamed: 18                               12588
+Unnamed: 19                               12588
+Unnamed: 20                               12588
+Unnamed: 21                               12588
+Unnamed: 22                               12588
+Unnamed: 23                               12588
+Unnamed: 24                               12588
+Unnamed: 25                               12588
+Fav Wins/Dog over                         12588
+Dog Wins/Fav over                         12588
+Unnamed: 28                               12588
+Unnamed: 29                               12588
+Unnamed: 30                               12588
+Unnamed: 31                               12588
+Unnamed: 32                               12588
+Unnamed: 33                               12588
+Unnamed: 34                               12588
+Unnamed: 35                               12588
+Unnamed: 36                               12588
+Unnamed: 37                               12588
+Unnamed: 38                               12588
+Clean K (W/L)                              1062
+Clean L (o/u)                              1062
+Unnamed: 41                               12588
+Unnamed: 42                               12588
+Unnamed: 43                               12588
+r=                                        12587
+N=                                        12587
+N2(games)=                                12587
+Unnamed: 47                               12588
+Unnamed: 48                               12588
+Unnamed: 49                               12586
+Unnamed: 50                               12585
+Unnamed: 51                               12585
+Unnamed: 52                               12588
+Unnamed: 53                               12586
+Unnamed: 54                               12585
+Unnamed: 55                               12585
+Unnamed: 56                               12587
+
+Unique Value Counts for Key Columns:
+  BIGDATABALL
+DATASET: 3 unique values
+    Values: ['NCAAB 2024-2025 Regular Season', 'NCAAB 2025 March Madness', 'NCAAB 2025 NIT']
+  TEAM: 705 unique values
+  CLOSING
+MONEYLINE: 291 unique values
+  Team W/L (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Team Over/Under Proj Team Total (1/0): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Team ML + Opp Team Over Win/Loss (1/0): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Unnamed: 13: 0 unique values
+  Unnamed: 14: 0 unique values
+  Unnamed: 15: 0 unique values
+  Unnamed: 16: 0 unique values
+  Unnamed: 17: 0 unique values
+  Unnamed: 18: 0 unique values
+  Unnamed: 19: 0 unique values
+  Unnamed: 20: 0 unique values
+  Unnamed: 21: 0 unique values
+  Unnamed: 22: 0 unique values
+  Unnamed: 23: 0 unique values
+  Unnamed: 24: 0 unique values
+  Unnamed: 25: 0 unique values
+  Fav Wins/Dog over: 0 unique values
+  Dog Wins/Fav over: 0 unique values
+  Unnamed: 28: 0 unique values
+  Unnamed: 29: 0 unique values
+  Unnamed: 30: 0 unique values
+  Unnamed: 31: 0 unique values
+  Unnamed: 32: 0 unique values
+  Unnamed: 33: 0 unique values
+  Unnamed: 34: 0 unique values
+  Unnamed: 35: 0 unique values
+  Unnamed: 36: 0 unique values
+  Unnamed: 37: 0 unique values
+  Unnamed: 38: 0 unique values
+  Clean K (W/L): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Clean L (o/u): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Unnamed: 41: 0 unique values
+  Unnamed: 42: 0 unique values
+  Unnamed: 43: 0 unique values
+  r=: 1 unique values
+    Values: [np.float64(0.2798906322045698)]
+  N=: 1 unique values
+    Values: [np.float64(11526.0)]
+  N2(games)=: 1 unique values
+    Values: [np.float64(5763.0)]
+  Unnamed: 47: 0 unique values
+  Unnamed: 48: 0 unique values
+  Unnamed: 49: 2 unique values
+    Values: ['OVER', 'UNDER']
+  Unnamed: 50: 3 unique values
+    Values: ['AN=1 (WIN)', 3698, 2065]
+  Unnamed: 51: 3 unique values
+    Values: ['AN=0(LOSS)', 2085, 3678]
+  Unnamed: 52: 0 unique values
+  Unnamed: 53: 2 unique values
+    Values: ['OVER %', 'UNDER %']
+  Unnamed: 54: 3 unique values
+    Values: ['AN=1 (WIN) %', 0.3208398403609231, 0.17916015963907686]
+  Unnamed: 55: 3 unique values
+    Values: ['AN=0(LOSS) %', 0.18089536699635606, 0.31910463300364394]
+  Unnamed: 56: 1 unique values
+    Values: [np.float64(176.0)]
+
+================================================================================
+
+
+================================================================================
+SHEET #2: -1 to -6.5
+================================================================================
+
+Dimensions: 6258 rows ╫ 57 columns
+
+Column Names (57 total):
+  - BIGDATABALL
+DATASET
+  - GAME-ID
+  - DATE
+  - TEAM
+  - F
+  - OPENING TOTAL
+  - CLOSING SPREAD
+  - CLOSING TOTAL
+  - CLOSING
+MONEYLINE
+  - PROJ TEAM TOTAL (CLOSE)
+  - Team W/L (1/0)
+  - Team Over/Under Proj Team Total (1/0)
+  - Team ML + Opp Team Over Win/Loss (1/0)
+  - Unnamed: 13
+  - Unnamed: 14
+  - Unnamed: 15
+  - Unnamed: 16
+  - Unnamed: 17
+  - Unnamed: 18
+  - Unnamed: 19
+  - Unnamed: 20
+  - Unnamed: 21
+  - Unnamed: 22
+  - Unnamed: 23
+  - Unnamed: 24
+  - Unnamed: 25
+  - Unnamed: 26
+  - Unnamed: 27
+  - Unnamed: 28
+  - Unnamed: 29
+  - Unnamed: 30
+  - Unnamed: 31
+  - Unnamed: 32
+  - Unnamed: 33
+  - Unnamed: 34
+  - Unnamed: 35
+  - Unnamed: 36
+  - Unnamed: 37
+  - Unnamed: 38
+  - Clean K (W/L)
+  - Clean L (o/u)
+  - Unnamed: 41
+  - Unnamed: 42
+  - Unnamed: 43
+  - r=
+  - N=
+  - N2(games)=
+  - Unnamed: 47
+  - Unnamed: 48
+  - Unnamed: 49
+  - Unnamed: 50
+  - Unnamed: 51
+  - Unnamed: 52
+  - Unnamed: 53
+  - Unnamed: 54
+  - Unnamed: 55
+  - Unnamed: 56
+
+Data Types:
+  BIGDATABALL
+DATASET: object
+  GAME-ID: int64
+  DATE: datetime64[ns]
+  TEAM: object
+  F: int64
+  OPENING TOTAL: float64
+  CLOSING SPREAD: float64
+  CLOSING TOTAL: float64
+  CLOSING
+MONEYLINE: object
+  PROJ TEAM TOTAL (CLOSE): float64
+  Team W/L (1/0): int64
+  Team Over/Under Proj Team Total (1/0): int64
+  Team ML + Opp Team Over Win/Loss (1/0): float64
+  Unnamed: 13: float64
+  Unnamed: 14: float64
+  Unnamed: 15: float64
+  Unnamed: 16: float64
+  Unnamed: 17: float64
+  Unnamed: 18: float64
+  Unnamed: 19: float64
+  Unnamed: 20: float64
+  Unnamed: 21: float64
+  Unnamed: 22: float64
+  Unnamed: 23: float64
+  Unnamed: 24: float64
+  Unnamed: 25: float64
+  Unnamed: 26: float64
+  Unnamed: 27: float64
+  Unnamed: 28: float64
+  Unnamed: 29: float64
+  Unnamed: 30: float64
+  Unnamed: 31: float64
+  Unnamed: 32: float64
+  Unnamed: 33: float64
+  Unnamed: 34: float64
+  Unnamed: 35: float64
+  Unnamed: 36: float64
+  Unnamed: 37: float64
+  Unnamed: 38: float64
+  Clean K (W/L): int64
+  Clean L (o/u): int64
+  Unnamed: 41: float64
+  Unnamed: 42: float64
+  Unnamed: 43: float64
+  r=: float64
+  N=: float64
+  N2(games)=: float64
+  Unnamed: 47: float64
+  Unnamed: 48: float64
+  Unnamed: 49: object
+  Unnamed: 50: object
+  Unnamed: 51: object
+  Unnamed: 52: float64
+  Unnamed: 53: object
+  Unnamed: 54: object
+  Unnamed: 55: object
+  Unnamed: 56: float64
+
+First 5 Rows Preview:
+             BIGDATABALL\nDATASET    GAME-ID       DATE                 TEAM    F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43        r=      N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53   Unnamed: 54   Unnamed: 55  Unnamed: 56
+0  NCAAB 2024-2025 Regular Season  401727062 2024-11-04         Baylor Bears   63          156.5             6.5          156.5               +190                    75.00               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN  0.359554  6258.0      3129.0          NaN          NaN         NaN  AN=1 (WIN)  AN=0(LOSS)          NaN         NaN  AN=1 (WIN) %  AN=0(LOSS) %          NaN
+1  NCAAB 2024-2025 Regular Season  401727062 2024-11-04     Gonzaga Bulldogs  101          156.5            -6.5          156.5               -250                    81.50               1                                      1                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              1          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN        OVER        2139        1015          NaN      OVER %      0.341802      0.162192        209.0
+2  NCAAB 2024-2025 Regular Season  401715355 2024-11-04     Texas A&M Aggies   61          143.5            -6.5          144.0               -258                    75.25               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN       UNDER         989        2115          NaN     UNDER %      0.158038      0.337967          NaN
+3  NCAAB 2024-2025 Regular Season  401715355 2024-11-04          UCF Knights   64          143.5             6.5          144.0               +210                    68.75               1                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+4  NCAAB 2024-2025 Regular Season  401715344 2024-11-04  Ohio State Buckeyes   80          146.5            -1.5          150.5               -130                    76.00               1                                      1                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              1          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+
+Last 5 Rows Preview:
+          BIGDATABALL\nDATASET    GAME-ID       DATE                  TEAM   F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43  r=  N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53 Unnamed: 54 Unnamed: 55  Unnamed: 56
+6253  NCAAB 2025 March Madness  401746080 2025-04-05      Duke Blue Devils  67          136.5            -4.5          137.5               -258                    71.00               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+6254            NCAAB 2025 NIT  401758636 2025-04-06  Nebraska Cornhuskers  77          158.5            -3.5          160.5               -192                    82.00               1                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+6255            NCAAB 2025 NIT  401758636 2025-04-06           UCF Knights  66          158.5             3.5          160.5               +160                    78.50               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+6256  NCAAB 2025 March Madness  401746082 2025-04-07        Florida Gators  65          140.5            -1.0          140.5               -118                    70.75               1                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+6257  NCAAB 2025 March Madness  401746082 2025-04-07       Houston Cougars  63          140.5             1.0          140.5               -102                    69.75               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+
+Basic Statistics:
+            GAME-ID                           DATE            F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43        r=      N=  N2(games)=  Unnamed: 47  Unnamed: 48  Unnamed: 52  Unnamed: 56
+count  6.258000e+03                           6258  6258.000000    5914.000000     6258.000000    6258.000000              6258.000000      6258.00000                            6258.000000                             6250.000000          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0     6258.00000    6258.000000          0.0          0.0          0.0  1.000000     1.0         1.0          0.0          0.0          0.0          1.0
+mean   4.017202e+08  2025-01-17 22:33:15.014381824    72.487057     145.148969        0.001518     144.343560                72.171021         0.49984                               0.503995                                0.161920          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN        0.49984       0.503995          NaN          NaN          NaN  0.359554  6258.0      3129.0          NaN          NaN          NaN        209.0
+min    4.017002e+08            2024-11-04 00:00:00    36.000000     -13.500000       -6.500000     116.500000                55.000000         0.00000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN        0.00000       0.000000          NaN          NaN          NaN  0.359554  6258.0      3129.0          NaN          NaN          NaN        209.0
+25%    4.017143e+08            2024-12-18 00:00:00    65.000000     138.500000       -3.500000     138.500000                68.750000         0.00000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN        0.00000       0.000000          NaN          NaN          NaN  0.359554  6258.0      3129.0          NaN          NaN          NaN        209.0
+50%    4.017212e+08            2025-01-23 00:00:00    72.000000     144.500000        1.000000     144.000000                72.000000         0.00000                               1.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN        0.00000       1.000000          NaN          NaN          NaN  0.359554  6258.0      3129.0          NaN          NaN          NaN        209.0
+75%    4.017248e+08            2025-02-18 00:00:00    80.000000     150.500000        3.500000     149.500000                75.250000         1.00000                               1.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN        1.00000       1.000000          NaN          NaN          NaN  0.359554  6258.0      3129.0          NaN          NaN          NaN        209.0
+max    4.017600e+08            2025-04-07 00:00:00   120.000000     238.500000        6.500000     180.500000                92.000000         1.00000                               1.000000                                1.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN        1.00000       1.000000          NaN          NaN          NaN  0.359554  6258.0      3129.0          NaN          NaN          NaN        209.0
+std    1.137430e+04                            NaN    11.009327      16.143610        4.000734       8.853642                 4.858001         0.50004                               0.500024                                0.368407          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN        0.50004       0.500024          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN          NaN          NaN
+
+Missing Values:
+OPENING TOTAL                              344
+Team ML + Opp Team Over Win/Loss (1/0)       8
+Unnamed: 13                               6258
+Unnamed: 14                               6258
+Unnamed: 15                               6258
+Unnamed: 16                               6258
+Unnamed: 17                               6258
+Unnamed: 18                               6258
+Unnamed: 19                               6258
+Unnamed: 20                               6258
+Unnamed: 21                               6258
+Unnamed: 22                               6258
+Unnamed: 23                               6258
+Unnamed: 24                               6258
+Unnamed: 25                               6258
+Unnamed: 26                               6258
+Unnamed: 27                               6258
+Unnamed: 28                               6258
+Unnamed: 29                               6258
+Unnamed: 30                               6258
+Unnamed: 31                               6258
+Unnamed: 32                               6258
+Unnamed: 33                               6258
+Unnamed: 34                               6258
+Unnamed: 35                               6258
+Unnamed: 36                               6258
+Unnamed: 37                               6258
+Unnamed: 38                               6258
+Unnamed: 41                               6258
+Unnamed: 42                               6258
+Unnamed: 43                               6258
+r=                                        6257
+N=                                        6257
+N2(games)=                                6257
+Unnamed: 47                               6258
+Unnamed: 48                               6258
+Unnamed: 49                               6256
+Unnamed: 50                               6255
+Unnamed: 51                               6255
+Unnamed: 52                               6258
+Unnamed: 53                               6256
+Unnamed: 54                               6255
+Unnamed: 55                               6255
+Unnamed: 56                               6257
+
+Unique Value Counts for Key Columns:
+  BIGDATABALL
+DATASET: 3 unique values
+    Values: ['NCAAB 2024-2025 Regular Season', 'NCAAB 2025 March Madness', 'NCAAB 2025 NIT']
+  TEAM: 363 unique values
+  CLOSING SPREAD: 24 unique values
+  CLOSING
+MONEYLINE: 129 unique values
+  Team W/L (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Team Over/Under Proj Team Total (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Team ML + Opp Team Over Win/Loss (1/0): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Unnamed: 13: 0 unique values
+  Unnamed: 14: 0 unique values
+  Unnamed: 15: 0 unique values
+  Unnamed: 16: 0 unique values
+  Unnamed: 17: 0 unique values
+  Unnamed: 18: 0 unique values
+  Unnamed: 19: 0 unique values
+  Unnamed: 20: 0 unique values
+  Unnamed: 21: 0 unique values
+  Unnamed: 22: 0 unique values
+  Unnamed: 23: 0 unique values
+  Unnamed: 24: 0 unique values
+  Unnamed: 25: 0 unique values
+  Unnamed: 26: 0 unique values
+  Unnamed: 27: 0 unique values
+  Unnamed: 28: 0 unique values
+  Unnamed: 29: 0 unique values
+  Unnamed: 30: 0 unique values
+  Unnamed: 31: 0 unique values
+  Unnamed: 32: 0 unique values
+  Unnamed: 33: 0 unique values
+  Unnamed: 34: 0 unique values
+  Unnamed: 35: 0 unique values
+  Unnamed: 36: 0 unique values
+  Unnamed: 37: 0 unique values
+  Unnamed: 38: 0 unique values
+  Clean K (W/L): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Clean L (o/u): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Unnamed: 41: 0 unique values
+  Unnamed: 42: 0 unique values
+  Unnamed: 43: 0 unique values
+  r=: 1 unique values
+    Values: [np.float64(0.3595538373982205)]
+  N=: 1 unique values
+    Values: [np.float64(6258.0)]
+  N2(games)=: 1 unique values
+    Values: [np.float64(3129.0)]
+  Unnamed: 47: 0 unique values
+  Unnamed: 48: 0 unique values
+  Unnamed: 49: 2 unique values
+    Values: ['OVER', 'UNDER']
+  Unnamed: 50: 3 unique values
+    Values: ['AN=1 (WIN)', 2139, 989]
+  Unnamed: 51: 3 unique values
+    Values: ['AN=0(LOSS)', 1015, 2115]
+  Unnamed: 52: 0 unique values
+  Unnamed: 53: 2 unique values
+    Values: ['OVER %', 'UNDER %']
+  Unnamed: 54: 3 unique values
+    Values: ['AN=1 (WIN) %', 0.3418024928092042, 0.1580377117289869]
+  Unnamed: 55: 3 unique values
+    Values: ['AN=0(LOSS) %', 0.1621923937360179, 0.337967401725791]
+  Unnamed: 56: 1 unique values
+    Values: [np.float64(209.0)]
+
+================================================================================
+
+
+================================================================================
+SHEET #3: -7 to -12.5
+================================================================================
+
+Dimensions: 3063 rows ╫ 57 columns
+
+Column Names (57 total):
+  - BIGDATABALL
+DATASET
+  - GAME-ID
+  - DATE
+  - TEAM
+  - F
+  - OPENING TOTAL
+  - CLOSING SPREAD
+  - CLOSING TOTAL
+  - CLOSING
+MONEYLINE
+  - PROJ TEAM TOTAL (CLOSE)
+  - Team W/L (1/0)
+  - Team Over/Under Proj Team Total (1/0)
+  - Team ML + Opp Team Over Win/Loss (1/0)
+  - Unnamed: 13
+  - Unnamed: 14
+  - Unnamed: 15
+  - Unnamed: 16
+  - Unnamed: 17
+  - Unnamed: 18
+  - Unnamed: 19
+  - Unnamed: 20
+  - Unnamed: 21
+  - Unnamed: 22
+  - Unnamed: 23
+  - Unnamed: 24
+  - Unnamed: 25
+  - Unnamed: 26
+  - Unnamed: 27
+  - Unnamed: 28
+  - Unnamed: 29
+  - Unnamed: 30
+  - Unnamed: 31
+  - Unnamed: 32
+  - Unnamed: 33
+  - Unnamed: 34
+  - Unnamed: 35
+  - Unnamed: 36
+  - Unnamed: 37
+  - Unnamed: 38
+  - Clean K (W/L)
+  - Clean L (o/u)
+  - Unnamed: 41
+  - Unnamed: 42
+  - Unnamed: 43
+  - r=
+  - N=
+  - N2(games)=
+  - Unnamed: 47
+  - Unnamed: 48
+  - Unnamed: 49
+  - Unnamed: 50
+  - Unnamed: 51
+  - Unnamed: 52
+  - Unnamed: 53
+  - Unnamed: 54
+  - Unnamed: 55
+  - Unnamed: 56
+
+Data Types:
+  BIGDATABALL
+DATASET: object
+  GAME-ID: int64
+  DATE: datetime64[ns]
+  TEAM: object
+  F: int64
+  OPENING TOTAL: float64
+  CLOSING SPREAD: float64
+  CLOSING TOTAL: float64
+  CLOSING
+MONEYLINE: int64
+  PROJ TEAM TOTAL (CLOSE): float64
+  Team W/L (1/0): int64
+  Team Over/Under Proj Team Total (1/0): int64
+  Team ML + Opp Team Over Win/Loss (1/0): float64
+  Unnamed: 13: float64
+  Unnamed: 14: float64
+  Unnamed: 15: float64
+  Unnamed: 16: float64
+  Unnamed: 17: float64
+  Unnamed: 18: float64
+  Unnamed: 19: float64
+  Unnamed: 20: float64
+  Unnamed: 21: float64
+  Unnamed: 22: float64
+  Unnamed: 23: float64
+  Unnamed: 24: float64
+  Unnamed: 25: float64
+  Unnamed: 26: float64
+  Unnamed: 27: float64
+  Unnamed: 28: float64
+  Unnamed: 29: float64
+  Unnamed: 30: float64
+  Unnamed: 31: float64
+  Unnamed: 32: float64
+  Unnamed: 33: float64
+  Unnamed: 34: float64
+  Unnamed: 35: float64
+  Unnamed: 36: float64
+  Unnamed: 37: float64
+  Unnamed: 38: float64
+  Clean K (W/L): int64
+  Clean L (o/u): int64
+  Unnamed: 41: float64
+  Unnamed: 42: float64
+  Unnamed: 43: float64
+  r=: float64
+  N=: float64
+  N2(games)=: float64
+  Unnamed: 47: float64
+  Unnamed: 48: float64
+  Unnamed: 49: object
+  Unnamed: 50: object
+  Unnamed: 51: object
+  Unnamed: 52: float64
+  Unnamed: 53: object
+  Unnamed: 54: object
+  Unnamed: 55: object
+  Unnamed: 56: float64
+
+First 5 Rows Preview:
+             BIGDATABALL\nDATASET    GAME-ID       DATE                 TEAM   F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL  CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43        r=      N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53   Unnamed: 54   Unnamed: 55  Unnamed: 56
+0  NCAAB 2024-2025 Regular Season  401714888 2024-11-04  South Florida Bulls  83          152.5            11.5          151.5                 390                     70.0               0                                      1                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              1          NaN          NaN          NaN  0.260203  3063.0      1531.5          NaN          NaN         NaN  AN=1 (WIN)  AN=0(LOSS)          NaN         NaN  AN=1 (WIN) %  AN=0(LOSS) %          NaN
+1  NCAAB 2024-2025 Regular Season  401714888 2024-11-04       Florida Gators  98          152.5           -11.5          151.5                -600                     81.5               1                                      1                                     1.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              1          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN        OVER         964         565          NaN      OVER %      0.314724       0.18446        171.0
+2  NCAAB 2024-2025 Regular Season  401718715 2024-11-04   Valparaiso Beacons  63          138.5            10.5          138.5                 425                     64.0               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN       UNDER         568         966          NaN     UNDER %      0.185439      0.315377          NaN
+3  NCAAB 2024-2025 Regular Season  401718715 2024-11-04       Liberty Flames  83          138.5           -10.5          138.5                -575                     74.5               1                                      1                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              1          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+4  NCAAB 2024-2025 Regular Season  401715874 2024-11-04      McNeese Cowboys  73          144.5           -10.5          144.5                -620                     77.5               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+
+Last 5 Rows Preview:
+          BIGDATABALL\nDATASET    GAME-ID       DATE                  TEAM    F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL  CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43  r=  N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53 Unnamed: 54 Unnamed: 55  Unnamed: 56
+3058            NCAAB 2025 NIT  401758624 2025-04-02   Boise State Broncos  100          154.5            -8.5          153.5                -410                     81.0               1                                      1                                     1.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              1          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+3059  NCAAB 2025 March Madness  401758631 2025-04-02  Nebraska Cornhuskers   81          153.5           -10.5          157.5                -600                     84.0               1                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+3060  NCAAB 2025 March Madness  401758631 2025-04-02      Georgetown Hoyas   69          153.5            10.5          157.5                 440                     73.5               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+3061            NCAAB 2025 NIT  401758629 2025-04-03           UCF Knights   88          151.5             7.5          157.5                 250                     75.0               1                                      1                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              1          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+3062            NCAAB 2025 NIT  401758629 2025-04-03   Cincinnati Bearcats   80          151.5            -7.5          157.5                -310                     82.5               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+
+Basic Statistics:
+            GAME-ID                           DATE            F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL  CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43        r=      N=  N2(games)=  Unnamed: 47  Unnamed: 48  Unnamed: 52  Unnamed: 56
+count  3.063000e+03                           3063  3063.000000    2894.000000     3063.000000    3063.000000         3063.000000              3063.000000     3063.000000                            3063.000000                             3062.000000          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0    3063.000000    3063.000000          0.0          0.0          0.0  1.000000     1.0         1.0          0.0          0.0          0.0          1.0
+mean   4.017200e+08  2025-01-15 18:02:42.193927424    73.050604     146.934001       -0.002612     145.465067          -70.210251                72.733839        0.500163                               0.499184                                0.184520          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500163       0.499184          NaN          NaN          NaN  0.260203  3063.0      1531.5          NaN          NaN          NaN        171.0
+min    4.017002e+08            2024-11-04 00:00:00    39.000000       5.500000      -12.500000     116.500000        -1450.000000                52.500000        0.000000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN          NaN  0.260203  3063.0      1531.5          NaN          NaN          NaN        171.0
+25%    4.017143e+08            2024-12-11 12:00:00    64.000000     139.500000       -9.000000     139.500000         -455.000000                68.000000        0.000000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN          NaN  0.260203  3063.0      1531.5          NaN          NaN          NaN        171.0
+50%    4.017211e+08            2025-01-21 00:00:00    73.000000     145.500000       -7.000000     145.500000         -270.000000                72.500000        1.000000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       0.000000          NaN          NaN          NaN  0.260203  3063.0      1531.5          NaN          NaN          NaN        171.0
+75%    4.017248e+08            2025-02-16 00:00:00    81.000000     151.500000        9.000000     151.500000          350.000000                77.500000        1.000000                               1.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN          NaN  0.260203  3063.0      1531.5          NaN          NaN          NaN        171.0
+max    4.017601e+08            2025-04-03 00:00:00   119.000000     234.500000       12.500000     181.500000          850.000000                97.000000        1.000000                               1.000000                                1.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN          NaN  0.260203  3063.0      1531.5          NaN          NaN          NaN        171.0
+std    1.050091e+04                            NaN    11.750970      15.306059        9.512393       8.761356          478.579514                 6.466911        0.500082                               0.500081                                0.387971          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500082       0.500081          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN          NaN          NaN
+
+Missing Values:
+OPENING TOTAL                              169
+Team ML + Opp Team Over Win/Loss (1/0)       1
+Unnamed: 13                               3063
+Unnamed: 14                               3063
+Unnamed: 15                               3063
+Unnamed: 16                               3063
+Unnamed: 17                               3063
+Unnamed: 18                               3063
+Unnamed: 19                               3063
+Unnamed: 20                               3063
+Unnamed: 21                               3063
+Unnamed: 22                               3063
+Unnamed: 23                               3063
+Unnamed: 24                               3063
+Unnamed: 25                               3063
+Unnamed: 26                               3063
+Unnamed: 27                               3063
+Unnamed: 28                               3063
+Unnamed: 29                               3063
+Unnamed: 30                               3063
+Unnamed: 31                               3063
+Unnamed: 32                               3063
+Unnamed: 33                               3063
+Unnamed: 34                               3063
+Unnamed: 35                               3063
+Unnamed: 36                               3063
+Unnamed: 37                               3063
+Unnamed: 38                               3063
+Unnamed: 41                               3063
+Unnamed: 42                               3063
+Unnamed: 43                               3063
+r=                                        3062
+N=                                        3062
+N2(games)=                                3062
+Unnamed: 47                               3063
+Unnamed: 48                               3063
+Unnamed: 49                               3061
+Unnamed: 50                               3060
+Unnamed: 51                               3060
+Unnamed: 52                               3063
+Unnamed: 53                               3061
+Unnamed: 54                               3060
+Unnamed: 55                               3060
+Unnamed: 56                               3062
+
+Unique Value Counts for Key Columns:
+  BIGDATABALL
+DATASET: 3 unique values
+    Values: ['NCAAB 2024-2025 Regular Season', 'NCAAB 2025 March Madness', 'NCAAB 2025 NIT']
+  TEAM: 364 unique values
+  CLOSING SPREAD: 24 unique values
+  Team W/L (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Team Over/Under Proj Team Total (1/0): 2 unique values
+    Values: [np.int64(1), np.int64(0)]
+  Team ML + Opp Team Over Win/Loss (1/0): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Unnamed: 13: 0 unique values
+  Unnamed: 14: 0 unique values
+  Unnamed: 15: 0 unique values
+  Unnamed: 16: 0 unique values
+  Unnamed: 17: 0 unique values
+  Unnamed: 18: 0 unique values
+  Unnamed: 19: 0 unique values
+  Unnamed: 20: 0 unique values
+  Unnamed: 21: 0 unique values
+  Unnamed: 22: 0 unique values
+  Unnamed: 23: 0 unique values
+  Unnamed: 24: 0 unique values
+  Unnamed: 25: 0 unique values
+  Unnamed: 26: 0 unique values
+  Unnamed: 27: 0 unique values
+  Unnamed: 28: 0 unique values
+  Unnamed: 29: 0 unique values
+  Unnamed: 30: 0 unique values
+  Unnamed: 31: 0 unique values
+  Unnamed: 32: 0 unique values
+  Unnamed: 33: 0 unique values
+  Unnamed: 34: 0 unique values
+  Unnamed: 35: 0 unique values
+  Unnamed: 36: 0 unique values
+  Unnamed: 37: 0 unique values
+  Unnamed: 38: 0 unique values
+  Clean K (W/L): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Clean L (o/u): 2 unique values
+    Values: [np.int64(1), np.int64(0)]
+  Unnamed: 41: 0 unique values
+  Unnamed: 42: 0 unique values
+  Unnamed: 43: 0 unique values
+  r=: 1 unique values
+    Values: [np.float64(0.26020330941671854)]
+  N=: 1 unique values
+    Values: [np.float64(3063.0)]
+  N2(games)=: 1 unique values
+    Values: [np.float64(1531.5)]
+  Unnamed: 47: 0 unique values
+  Unnamed: 48: 0 unique values
+  Unnamed: 49: 2 unique values
+    Values: ['OVER', 'UNDER']
+  Unnamed: 50: 3 unique values
+    Values: ['AN=1 (WIN)', 964, 568]
+  Unnamed: 51: 3 unique values
+    Values: ['AN=0(LOSS)', 565, 966]
+  Unnamed: 52: 0 unique values
+  Unnamed: 53: 2 unique values
+    Values: ['OVER %', 'UNDER %']
+  Unnamed: 54: 3 unique values
+    Values: ['AN=1 (WIN) %', 0.3147241266731962, 0.18543911198171728]
+  Unnamed: 55: 3 unique values
+    Values: ['AN=0(LOSS) %', 0.18445968005223637, 0.31537708129285014]
+  Unnamed: 56: 1 unique values
+    Values: [np.float64(171.0)]
+
+================================================================================
+
+
+================================================================================
+SHEET #4: o144.5 and lower
+================================================================================
+
+Dimensions: 5831 rows ╫ 57 columns
+
+Column Names (57 total):
+  - BIGDATABALL
+DATASET
+  - GAME-ID
+  - DATE
+  - TEAM
+  - F
+  - OPENING TOTAL
+  - CLOSING SPREAD
+  - CLOSING TOTAL
+  - CLOSING
+MONEYLINE
+  - PROJ TEAM TOTAL (CLOSE)
+  - Team W/L (1/0)
+  - Team Over/Under Proj Team Total (1/0)
+  - Team ML + Opp Team Over Win/Loss (1/0)
+  - Unnamed: 13
+  - Unnamed: 14
+  - Unnamed: 15
+  - Unnamed: 16
+  - Unnamed: 17
+  - Unnamed: 18
+  - Unnamed: 19
+  - Unnamed: 20
+  - Unnamed: 21
+  - Unnamed: 22
+  - Unnamed: 23
+  - Unnamed: 24
+  - Unnamed: 25
+  - Unnamed: 26
+  - Unnamed: 27
+  - Unnamed: 28
+  - Unnamed: 29
+  - Unnamed: 30
+  - Unnamed: 31
+  - Unnamed: 32
+  - Unnamed: 33
+  - Unnamed: 34
+  - Unnamed: 35
+  - Unnamed: 36
+  - Unnamed: 37
+  - Unnamed: 38
+  - Clean K (W/L)
+  - Clean L (o/u)
+  - Unnamed: 41
+  - Unnamed: 42
+  - Unnamed: 43
+  - r=
+  - N=
+  - N2(games)=
+  - Unnamed: 47
+  - Unnamed: 48
+  - Unnamed: 49
+  - Unnamed: 50
+  - Unnamed: 51
+  - Unnamed: 52
+  - Unnamed: 53
+  - Unnamed: 54
+  - Unnamed: 55
+  - Unnamed: 56
+
+Data Types:
+  BIGDATABALL
+DATASET: object
+  GAME-ID: int64
+  DATE: datetime64[ns]
+  TEAM: object
+  F: int64
+  OPENING TOTAL: float64
+  CLOSING SPREAD: float64
+  CLOSING TOTAL: float64
+  CLOSING
+MONEYLINE: object
+  PROJ TEAM TOTAL (CLOSE): float64
+  Team W/L (1/0): int64
+  Team Over/Under Proj Team Total (1/0): float64
+  Team ML + Opp Team Over Win/Loss (1/0): float64
+  Unnamed: 13: float64
+  Unnamed: 14: float64
+  Unnamed: 15: float64
+  Unnamed: 16: float64
+  Unnamed: 17: float64
+  Unnamed: 18: float64
+  Unnamed: 19: float64
+  Unnamed: 20: float64
+  Unnamed: 21: float64
+  Unnamed: 22: float64
+  Unnamed: 23: float64
+  Unnamed: 24: float64
+  Unnamed: 25: float64
+  Unnamed: 26: float64
+  Unnamed: 27: float64
+  Unnamed: 28: float64
+  Unnamed: 29: float64
+  Unnamed: 30: float64
+  Unnamed: 31: float64
+  Unnamed: 32: float64
+  Unnamed: 33: float64
+  Unnamed: 34: float64
+  Unnamed: 35: float64
+  Unnamed: 36: float64
+  Unnamed: 37: float64
+  Unnamed: 38: float64
+  Clean K (W/L): float64
+  Clean L (o/u): float64
+  Unnamed: 41: float64
+  Unnamed: 42: float64
+  Unnamed: 43: float64
+  r=: float64
+  N=: float64
+  N2(games)=: float64
+  Unnamed: 47: float64
+  Unnamed: 48: float64
+  Unnamed: 49: object
+  Unnamed: 50: object
+  Unnamed: 51: object
+  Unnamed: 52: float64
+  Unnamed: 53: object
+  Unnamed: 54: object
+  Unnamed: 55: object
+  Unnamed: 56: float64
+
+First 5 Rows Preview:
+             BIGDATABALL\nDATASET    GAME-ID       DATE                                   TEAM   F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43        r=      N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53   Unnamed: 54   Unnamed: 55  Unnamed: 56
+0  NCAAB 2024-2025 Regular Season  401706926 2024-11-04                   Jackson State Tigers  40          136.5            36.5          136.5              +2000                     50.0               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN          NaN  0.299145  5830.0      2915.0          NaN          NaN         NaN  AN=1 (WIN)  AN=0(LOSS)          NaN         NaN  AN=1 (WIN) %  AN=0(LOSS) %          NaN
+1  NCAAB 2024-2025 Regular Season  401706926 2024-11-04                        Houston Cougars  97          136.5           -36.5          136.5              -6500                     86.5               1                                    1.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            1.0          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN        OVER        1885        1014          NaN      OVER %      0.323328      0.173928        187.0
+2  NCAAB 2024-2025 Regular Season  401706954 2024-11-04  Mississippi Valley State Delta Devils  44          131.5            46.5          133.5              +7500                     43.5               0                                    1.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            1.0          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN       UNDER        1029        1902          NaN     UNDER %      0.176501      0.326244          NaN
+3  NCAAB 2024-2025 Regular Season  401706954 2024-11-04                    Iowa State Cyclones  83          131.5           -46.5          133.5            -100000                     90.0               1                                    0.0                                     1.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            0.0          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+4  NCAAB 2024-2025 Regular Season  401706881 2024-11-04                      Maine Black Bears  62          136.5            32.5          139.5              +4000                     53.5               0                                    1.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            1.0          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+
+Last 5 Rows Preview:
+          BIGDATABALL\nDATASET    GAME-ID       DATE                 TEAM   F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43  r=  N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53 Unnamed: 54 Unnamed: 55  Unnamed: 56
+5826            NCAAB 2025 NIT  401751978 2025-04-01  UC Irvine Anteaters  69          128.5             1.0          127.5               even                    63.25               1                                    1.0                                     1.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            1.0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+5827  NCAAB 2025 March Madness  401746080 2025-04-05      Houston Cougars  70          136.5             4.5          137.5               +210                    66.50               1                                    1.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            1.0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+5828  NCAAB 2025 March Madness  401746080 2025-04-05     Duke Blue Devils  67          136.5            -4.5          137.5               -258                    71.00               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+5829  NCAAB 2025 March Madness  401746082 2025-04-07       Florida Gators  65          140.5            -1.0          140.5               -118                    70.75               1                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            0.0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+5830  NCAAB 2025 March Madness  401746082 2025-04-07      Houston Cougars  63          140.5             1.0          140.5               -102                    69.75               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+
+Basic Statistics:
+            GAME-ID                           DATE            F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43        r=      N=  N2(games)=  Unnamed: 47  Unnamed: 48  Unnamed: 52  Unnamed: 56
+count  5.831000e+03                           5831  5831.000000    5429.000000     5830.000000    5831.000000              5830.000000     5831.000000                            5830.000000                             5824.000000          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0    5830.000000    5830.000000          0.0          0.0          0.0  1.000000     1.0         1.0          0.0          0.0          0.0          1.0
+mean   4.017197e+08  2025-01-14 09:48:00.123478016    69.349854     139.224627        0.001372     138.027011                69.012479        0.499914                               0.497256                                0.173764          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.499828       0.497256          NaN          NaN          NaN  0.299145  5830.0      2915.0          NaN          NaN          NaN        187.0
+min    4.017002e+08            2024-11-04 00:00:00    28.000000      -2.500000      -46.500000     116.500000                43.250000        0.000000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN          NaN  0.299145  5830.0      2915.0          NaN          NaN          NaN        187.0
+25%    4.017143e+08            2024-12-13 00:00:00    62.000000     135.500000       -5.875000     135.000000                65.500000        0.000000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN          NaN  0.299145  5830.0      2915.0          NaN          NaN          NaN        187.0
+50%    4.017211e+08            2025-01-18 00:00:00    69.000000     139.500000        1.000000     139.000000                69.000000        0.000000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN          NaN  0.299145  5830.0      2915.0          NaN          NaN          NaN        187.0
+75%    4.017244e+08            2025-02-15 00:00:00    77.000000     142.500000        6.000000     142.000000                72.500000        1.000000                               1.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN          NaN  0.299145  5830.0      2915.0          NaN          NaN          NaN        187.0
+max    4.017601e+08            2025-04-07 00:00:00   116.000000     238.500000       46.500000     144.500000                95.000000        1.000000                               1.000000                                1.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN          NaN  0.299145  5830.0      2915.0          NaN          NaN          NaN        187.0
+std    1.073777e+04                            NaN    11.069005      13.765601       10.084839       5.093836                 5.649125        0.500043                               0.500035                                0.378939          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500043       0.500035          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN          NaN          NaN
+
+Missing Values:
+OPENING TOTAL                              402
+CLOSING SPREAD                               1
+CLOSING\nMONEYLINE                           2
+PROJ TEAM TOTAL (CLOSE)                      1
+Team Over/Under Proj Team Total (1/0)        1
+Team ML + Opp Team Over Win/Loss (1/0)       7
+Unnamed: 13                               5831
+Unnamed: 14                               5831
+Unnamed: 15                               5831
+Unnamed: 16                               5831
+Unnamed: 17                               5831
+Unnamed: 18                               5831
+Unnamed: 19                               5831
+Unnamed: 20                               5831
+Unnamed: 21                               5831
+Unnamed: 22                               5831
+Unnamed: 23                               5831
+Unnamed: 24                               5831
+Unnamed: 25                               5831
+Unnamed: 26                               5831
+Unnamed: 27                               5831
+Unnamed: 28                               5831
+Unnamed: 29                               5831
+Unnamed: 30                               5831
+Unnamed: 31                               5831
+Unnamed: 32                               5831
+Unnamed: 33                               5831
+Unnamed: 34                               5831
+Unnamed: 35                               5831
+Unnamed: 36                               5831
+Unnamed: 37                               5831
+Unnamed: 38                               5831
+Clean K (W/L)                                1
+Clean L (o/u)                                1
+Unnamed: 41                               5831
+Unnamed: 42                               5831
+Unnamed: 43                               5831
+r=                                        5830
+N=                                        5830
+N2(games)=                                5830
+Unnamed: 47                               5831
+Unnamed: 48                               5831
+Unnamed: 49                               5829
+Unnamed: 50                               5828
+Unnamed: 51                               5828
+Unnamed: 52                               5831
+Unnamed: 53                               5829
+Unnamed: 54                               5828
+Unnamed: 55                               5828
+Unnamed: 56                               5830
+
+Unique Value Counts for Key Columns:
+  BIGDATABALL
+DATASET: 3 unique values
+    Values: ['NCAAB 2024-2025 Regular Season', 'NCAAB 2025 March Madness', 'NCAAB 2025 NIT']
+  TEAM: 362 unique values
+  CLOSING
+MONEYLINE: 264 unique values
+  Team W/L (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Team Over/Under Proj Team Total (1/0): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Team ML + Opp Team Over Win/Loss (1/0): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Unnamed: 13: 0 unique values
+  Unnamed: 14: 0 unique values
+  Unnamed: 15: 0 unique values
+  Unnamed: 16: 0 unique values
+  Unnamed: 17: 0 unique values
+  Unnamed: 18: 0 unique values
+  Unnamed: 19: 0 unique values
+  Unnamed: 20: 0 unique values
+  Unnamed: 21: 0 unique values
+  Unnamed: 22: 0 unique values
+  Unnamed: 23: 0 unique values
+  Unnamed: 24: 0 unique values
+  Unnamed: 25: 0 unique values
+  Unnamed: 26: 0 unique values
+  Unnamed: 27: 0 unique values
+  Unnamed: 28: 0 unique values
+  Unnamed: 29: 0 unique values
+  Unnamed: 30: 0 unique values
+  Unnamed: 31: 0 unique values
+  Unnamed: 32: 0 unique values
+  Unnamed: 33: 0 unique values
+  Unnamed: 34: 0 unique values
+  Unnamed: 35: 0 unique values
+  Unnamed: 36: 0 unique values
+  Unnamed: 37: 0 unique values
+  Unnamed: 38: 0 unique values
+  Clean K (W/L): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Clean L (o/u): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Unnamed: 41: 0 unique values
+  Unnamed: 42: 0 unique values
+  Unnamed: 43: 0 unique values
+  r=: 1 unique values
+    Values: [np.float64(0.29914500797847965)]
+  N=: 1 unique values
+    Values: [np.float64(5830.0)]
+  N2(games)=: 1 unique values
+    Values: [np.float64(2915.0)]
+  Unnamed: 47: 0 unique values
+  Unnamed: 48: 0 unique values
+  Unnamed: 49: 2 unique values
+    Values: ['OVER', 'UNDER']
+  Unnamed: 50: 3 unique values
+    Values: ['AN=1 (WIN)', 1885, 1029]
+  Unnamed: 51: 3 unique values
+    Values: ['AN=0(LOSS)', 1014, 1902]
+  Unnamed: 52: 0 unique values
+  Unnamed: 53: 2 unique values
+    Values: ['OVER %', 'UNDER %']
+  Unnamed: 54: 3 unique values
+    Values: ['AN=1 (WIN) %', 0.32332761578044594, 0.1765008576329331]
+  Unnamed: 55: 3 unique values
+    Values: ['AN=0(LOSS) %', 0.17392795883361922, 0.32624356775300173]
+  Unnamed: 56: 1 unique values
+    Values: [np.float64(187.0)]
+
+================================================================================
+
+
+================================================================================
+SHEET #5: o145 and higher
+================================================================================
+
+Dimensions: 5694 rows ╫ 57 columns
+
+Column Names (57 total):
+  - BIGDATABALL
+DATASET
+  - GAME-ID
+  - DATE
+  - TEAM
+  - F
+  - OPENING TOTAL
+  - CLOSING SPREAD
+  - CLOSING TOTAL
+  - CLOSING
+MONEYLINE
+  - PROJ TEAM TOTAL (CLOSE)
+  - Team W/L (1/0)
+  - Team Over/Under Proj Team Total (1/0)
+  - Team ML + Opp Team Over Win/Loss (1/0)
+  - Unnamed: 13
+  - Unnamed: 14
+  - Unnamed: 15
+  - Unnamed: 16
+  - Unnamed: 17
+  - Unnamed: 18
+  - Unnamed: 19
+  - Unnamed: 20
+  - Unnamed: 21
+  - Unnamed: 22
+  - Unnamed: 23
+  - Unnamed: 24
+  - Unnamed: 25
+  - Unnamed: 26
+  - Unnamed: 27
+  - Unnamed: 28
+  - Unnamed: 29
+  - Unnamed: 30
+  - Unnamed: 31
+  - Unnamed: 32
+  - Unnamed: 33
+  - Unnamed: 34
+  - Unnamed: 35
+  - Unnamed: 36
+  - Unnamed: 37
+  - Unnamed: 38
+  - Clean K (W/L)
+  - Clean L (o/u)
+  - Unnamed: 41
+  - Unnamed: 42
+  - Unnamed: 43
+  - r=
+  - N=
+  - N2(games)=
+  - Unnamed: 47
+  - Unnamed: 48
+  - Unnamed: 49
+  - Unnamed: 50
+  - Unnamed: 51
+  - Unnamed: 52
+  - Unnamed: 53
+  - Unnamed: 54
+  - Unnamed: 55
+  - Unnamed: 56
+
+Data Types:
+  BIGDATABALL
+DATASET: object
+  GAME-ID: int64
+  DATE: datetime64[ns]
+  TEAM: object
+  F: int64
+  OPENING TOTAL: float64
+  CLOSING SPREAD: float64
+  CLOSING TOTAL: float64
+  CLOSING
+MONEYLINE: object
+  PROJ TEAM TOTAL (CLOSE): float64
+  Team W/L (1/0): int64
+  Team Over/Under Proj Team Total (1/0): int64
+  Team ML + Opp Team Over Win/Loss (1/0): float64
+  Unnamed: 13: float64
+  Unnamed: 14: float64
+  Unnamed: 15: float64
+  Unnamed: 16: float64
+  Unnamed: 17: float64
+  Unnamed: 18: float64
+  Unnamed: 19: float64
+  Unnamed: 20: float64
+  Unnamed: 21: float64
+  Unnamed: 22: float64
+  Unnamed: 23: float64
+  Unnamed: 24: float64
+  Unnamed: 25: float64
+  Unnamed: 26: float64
+  Unnamed: 27: float64
+  Unnamed: 28: float64
+  Unnamed: 29: float64
+  Unnamed: 30: float64
+  Unnamed: 31: float64
+  Unnamed: 32: float64
+  Unnamed: 33: float64
+  Unnamed: 34: float64
+  Unnamed: 35: float64
+  Unnamed: 36: float64
+  Unnamed: 37: float64
+  Unnamed: 38: float64
+  Clean K (W/L): int64
+  Clean L (o/u): int64
+  Unnamed: 41: float64
+  Unnamed: 42: float64
+  Unnamed: 43: float64
+  r=: float64
+  N=: float64
+  N2(games)=: float64
+  Unnamed: 47: float64
+  Unnamed: 48: float64
+  Unnamed: 49: object
+  Unnamed: 50: object
+  Unnamed: 51: object
+  Unnamed: 52: float64
+  Unnamed: 53: object
+  Unnamed: 54: object
+  Unnamed: 55: object
+  Unnamed: 56: float64
+
+First 5 Rows Preview:
+             BIGDATABALL\nDATASET    GAME-ID       DATE                    TEAM    F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43        r=      N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53   Unnamed: 54   Unnamed: 55  Unnamed: 56
+0  NCAAB 2024-2025 Regular Season  401706962 2024-11-04            Howard Bison   57          152.5            28.5          156.5              +2200                     64.0               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN  0.260289  5694.0      2847.0          NaN          NaN         NaN  AN=1 (WIN)  AN=0(LOSS)          NaN         NaN  AN=1 (WIN) %  AN=0(LOSS) %          NaN
+1  NCAAB 2024-2025 Regular Season  401706962 2024-11-04         Kansas Jayhawks   87          152.5           -28.5          156.5              -8000                     92.5               1                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN        OVER        1812        1070          NaN      OVER %       0.31823      0.187917        166.0
+2  NCAAB 2024-2025 Regular Season  401719228 2024-11-04  UNC Asheville Bulldogs   54          162.5            28.5          163.5              +3000                     67.5               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN       UNDER        1036        1776          NaN     UNDER %      0.181946      0.311907          NaN
+3  NCAAB 2024-2025 Regular Season  401719228 2024-11-04    Alabama Crimson Tide  110          162.5           -28.5          163.5             -10000                     96.0               1                                      1                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              1          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+4  NCAAB 2024-2025 Regular Season  401727062 2024-11-04            Baylor Bears   63          156.5             6.5          156.5               +190                     75.0               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+
+Last 5 Rows Preview:
+          BIGDATABALL\nDATASET    GAME-ID       DATE                  TEAM   F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43  r=  N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53 Unnamed: 54 Unnamed: 55  Unnamed: 56
+5689            NCAAB 2025 NIT  401758633 2025-04-05    Villanova Wildcats  98          156.5            -3.5          156.5               -180                     80.0               0                                      1                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              1          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+5690  NCAAB 2025 March Madness  401746081 2025-04-05        Florida Gators  79          160.5            -2.5          158.5               -155                     80.5               1                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+5691  NCAAB 2025 March Madness  401746081 2025-04-05         Auburn Tigers  73          160.5             2.5          158.5               +130                     78.0               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+5692            NCAAB 2025 NIT  401758636 2025-04-06  Nebraska Cornhuskers  77          158.5            -3.5          160.5               -192                     82.0               1                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+5693            NCAAB 2025 NIT  401758636 2025-04-06           UCF Knights  66          158.5             3.5          160.5               +160                     78.5               0                                      0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+
+Basic Statistics:
+            GAME-ID                           DATE            F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43        r=      N=  N2(games)=  Unnamed: 47  Unnamed: 48  Unnamed: 52  Unnamed: 56
+count  5.694000e+03                           5694  5694.000000    5461.000000     5694.000000    5694.000000              5694.000000     5694.000000                            5694.000000                             5690.000000          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0    5694.000000    5694.000000          0.0          0.0          0.0  1.000000     1.0         1.0          0.0          0.0          0.0          1.0
+mean   4.017194e+08  2025-01-09 09:44:26.807165184    76.406041     152.477660        0.001581     152.059800                76.029110        0.500176                               0.506147                                0.187873          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500176       0.506147          NaN          NaN          NaN  0.260289  5694.0      2847.0          NaN          NaN          NaN        166.0
+min    4.017002e+08            2024-11-04 00:00:00    30.000000     -17.500000      -49.500000     145.000000                49.500000        0.000000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN          NaN  0.260289  5694.0      2847.0          NaN          NaN          NaN        166.0
+25%    4.017117e+08            2024-12-02 00:00:00    68.000000     147.500000       -6.500000     147.500000                72.000000        0.000000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN          NaN  0.260289  5694.0      2847.0          NaN          NaN          NaN        166.0
+50%    4.017208e+08            2025-01-11 00:00:00    76.000000     150.500000        0.000000     151.000000                75.750000        1.000000                               1.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN          NaN  0.260289  5694.0      2847.0          NaN          NaN          NaN        166.0
+75%    4.017245e+08            2025-02-15 00:00:00    84.000000     154.500000        6.500000     155.000000                80.000000        1.000000                               1.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN          NaN  0.260289  5694.0      2847.0          NaN          NaN          NaN        166.0
+max    4.017586e+08            2025-04-06 00:00:00   121.000000     238.500000       49.500000     181.500000               102.000000        1.000000                               1.000000                                1.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN          NaN  0.260289  5694.0      2847.0          NaN          NaN          NaN        166.0
+std    1.065761e+04                            NaN    12.085003      13.641252       11.483578       5.733726                 6.417746        0.500044                               0.500006                                0.390645          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500044       0.500006          NaN          NaN          NaN       NaN     NaN         NaN          NaN          NaN          NaN          NaN
+
+Missing Values:
+OPENING TOTAL                              233
+CLOSING\nMONEYLINE                           2
+Team ML + Opp Team Over Win/Loss (1/0)       4
+Unnamed: 13                               5694
+Unnamed: 14                               5694
+Unnamed: 15                               5694
+Unnamed: 16                               5694
+Unnamed: 17                               5694
+Unnamed: 18                               5694
+Unnamed: 19                               5694
+Unnamed: 20                               5694
+Unnamed: 21                               5694
+Unnamed: 22                               5694
+Unnamed: 23                               5694
+Unnamed: 24                               5694
+Unnamed: 25                               5694
+Unnamed: 26                               5694
+Unnamed: 27                               5694
+Unnamed: 28                               5694
+Unnamed: 29                               5694
+Unnamed: 30                               5694
+Unnamed: 31                               5694
+Unnamed: 32                               5694
+Unnamed: 33                               5694
+Unnamed: 34                               5694
+Unnamed: 35                               5694
+Unnamed: 36                               5694
+Unnamed: 37                               5694
+Unnamed: 38                               5694
+Unnamed: 41                               5694
+Unnamed: 42                               5694
+Unnamed: 43                               5694
+r=                                        5693
+N=                                        5693
+N2(games)=                                5693
+Unnamed: 47                               5694
+Unnamed: 48                               5694
+Unnamed: 49                               5692
+Unnamed: 50                               5691
+Unnamed: 51                               5691
+Unnamed: 52                               5694
+Unnamed: 53                               5690
+Unnamed: 54                               5691
+Unnamed: 55                               5691
+Unnamed: 56                               5693
+
+Unique Value Counts for Key Columns:
+  BIGDATABALL
+DATASET: 3 unique values
+    Values: ['NCAAB 2024-2025 Regular Season', 'NCAAB 2025 March Madness', 'NCAAB 2025 NIT']
+  TEAM: 363 unique values
+  CLOSING
+MONEYLINE: 249 unique values
+  Team W/L (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Team Over/Under Proj Team Total (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Team ML + Opp Team Over Win/Loss (1/0): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Unnamed: 13: 0 unique values
+  Unnamed: 14: 0 unique values
+  Unnamed: 15: 0 unique values
+  Unnamed: 16: 0 unique values
+  Unnamed: 17: 0 unique values
+  Unnamed: 18: 0 unique values
+  Unnamed: 19: 0 unique values
+  Unnamed: 20: 0 unique values
+  Unnamed: 21: 0 unique values
+  Unnamed: 22: 0 unique values
+  Unnamed: 23: 0 unique values
+  Unnamed: 24: 0 unique values
+  Unnamed: 25: 0 unique values
+  Unnamed: 26: 0 unique values
+  Unnamed: 27: 0 unique values
+  Unnamed: 28: 0 unique values
+  Unnamed: 29: 0 unique values
+  Unnamed: 30: 0 unique values
+  Unnamed: 31: 0 unique values
+  Unnamed: 32: 0 unique values
+  Unnamed: 33: 0 unique values
+  Unnamed: 34: 0 unique values
+  Unnamed: 35: 0 unique values
+  Unnamed: 36: 0 unique values
+  Unnamed: 37: 0 unique values
+  Unnamed: 38: 0 unique values
+  Clean K (W/L): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Clean L (o/u): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Unnamed: 41: 0 unique values
+  Unnamed: 42: 0 unique values
+  Unnamed: 43: 0 unique values
+  r=: 1 unique values
+    Values: [np.float64(0.2602893405354374)]
+  N=: 1 unique values
+    Values: [np.float64(5694.0)]
+  N2(games)=: 1 unique values
+    Values: [np.float64(2847.0)]
+  Unnamed: 47: 0 unique values
+  Unnamed: 48: 0 unique values
+  Unnamed: 49: 2 unique values
+    Values: ['OVER', 'UNDER']
+  Unnamed: 50: 3 unique values
+    Values: ['AN=1 (WIN)', 1812, 1036]
+  Unnamed: 51: 3 unique values
+    Values: ['AN=0(LOSS)', 1070, 1776]
+  Unnamed: 52: 0 unique values
+  Unnamed: 53: 4 unique values
+    Values: ['OVER %', 'UNDER %', 144.5, 144.96]
+  Unnamed: 54: 3 unique values
+    Values: ['AN=1 (WIN) %', 0.31822971548998946, 0.18194590797330523]
+  Unnamed: 55: 3 unique values
+    Values: ['AN=0(LOSS) %', 0.1879171057253249, 0.3119072708113804]
+  Unnamed: 56: 1 unique values
+    Values: [np.float64(166.0)]
+
+================================================================================
+
+
+================================================================================
+SHEET #6: o158 and higher
+================================================================================
+
+Dimensions: 868 rows ╫ 57 columns
+
+Column Names (57 total):
+  - BIGDATABALL
+DATASET
+  - GAME-ID
+  - DATE
+  - TEAM
+  - F
+  - OPENING TOTAL
+  - CLOSING SPREAD
+  - CLOSING TOTAL
+  - CLOSING
+MONEYLINE
+  - PROJ TEAM TOTAL (CLOSE)
+  - Team W/L (1/0)
+  - Team Over/Under Proj Team Total (1/0)
+  - Team ML + Opp Team Over Win/Loss (1/0)
+  - Unnamed: 13
+  - Unnamed: 14
+  - Unnamed: 15
+  - Unnamed: 16
+  - Unnamed: 17
+  - Unnamed: 18
+  - Unnamed: 19
+  - Unnamed: 20
+  - Unnamed: 21
+  - Unnamed: 22
+  - Unnamed: 23
+  - Unnamed: 24
+  - Unnamed: 25
+  - Unnamed: 26
+  - Unnamed: 27
+  - Unnamed: 28
+  - Unnamed: 29
+  - Unnamed: 30
+  - Unnamed: 31
+  - Unnamed: 32
+  - Unnamed: 33
+  - Unnamed: 34
+  - Unnamed: 35
+  - Unnamed: 36
+  - Unnamed: 37
+  - Unnamed: 38
+  - Clean K (W/L)
+  - Clean L (o/u)
+  - Unnamed: 41
+  - Unnamed: 42
+  - Unnamed: 43
+  - r=
+  - N=
+  - N2(games)=
+  - Unnamed: 47
+  - Unnamed: 48
+  - Unnamed: 49
+  - Unnamed: 50
+  - Unnamed: 51
+  - Unnamed: 52
+  - Unnamed: 53
+  - Unnamed: 54
+  - Unnamed: 55
+  - Unnamed: 56
+
+Data Types:
+  BIGDATABALL
+DATASET: object
+  GAME-ID: int64
+  DATE: datetime64[ns]
+  TEAM: object
+  F: int64
+  OPENING TOTAL: float64
+  CLOSING SPREAD: float64
+  CLOSING TOTAL: float64
+  CLOSING
+MONEYLINE: object
+  PROJ TEAM TOTAL (CLOSE): float64
+  Team W/L (1/0): int64
+  Team Over/Under Proj Team Total (1/0): int64
+  Team ML + Opp Team Over Win/Loss (1/0): int64
+  Unnamed: 13: float64
+  Unnamed: 14: float64
+  Unnamed: 15: float64
+  Unnamed: 16: float64
+  Unnamed: 17: float64
+  Unnamed: 18: float64
+  Unnamed: 19: float64
+  Unnamed: 20: float64
+  Unnamed: 21: float64
+  Unnamed: 22: float64
+  Unnamed: 23: float64
+  Unnamed: 24: float64
+  Unnamed: 25: float64
+  Unnamed: 26: float64
+  Unnamed: 27: float64
+  Unnamed: 28: float64
+  Unnamed: 29: float64
+  Unnamed: 30: float64
+  Unnamed: 31: float64
+  Unnamed: 32: float64
+  Unnamed: 33: float64
+  Unnamed: 34: float64
+  Unnamed: 35: float64
+  Unnamed: 36: float64
+  Unnamed: 37: float64
+  Unnamed: 38: float64
+  Clean K (W/L): int64
+  Clean L (o/u): int64
+  Unnamed: 41: float64
+  Unnamed: 42: float64
+  Unnamed: 43: float64
+  r=: float64
+  N=: float64
+  N2(games)=: float64
+  Unnamed: 47: float64
+  Unnamed: 48: float64
+  Unnamed: 49: object
+  Unnamed: 50: object
+  Unnamed: 51: object
+  Unnamed: 52: float64
+  Unnamed: 53: object
+  Unnamed: 54: object
+  Unnamed: 55: object
+  Unnamed: 56: float64
+
+First 5 Rows Preview:
+             BIGDATABALL\nDATASET    GAME-ID       DATE                    TEAM    F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43       r=     N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53   Unnamed: 54   Unnamed: 55  Unnamed: 56
+0  NCAAB 2024-2025 Regular Season  401719228 2024-11-04  UNC Asheville Bulldogs   54          162.5            28.5          163.5              +3000                     67.5               0                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN  0.23324  868.0       434.0          NaN          NaN         NaN  AN=1 (WIN)  AN=0(LOSS)          NaN         NaN  AN=1 (WIN) %  AN=0(LOSS) %          NaN
+1  NCAAB 2024-2025 Regular Season  401719228 2024-11-04    Alabama Crimson Tide  110          162.5           -28.5          163.5             -10000                     96.0               1                                      1                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              1          NaN          NaN          NaN      NaN    NaN         NaN          NaN          NaN        OVER         282         181          NaN      OVER %      0.324885      0.208525        139.0
+2  NCAAB 2024-2025 Regular Season  401714908 2024-11-04    Wright State Raiders   62          161.5            21.5          161.5              +1300                     70.0               0                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN      NaN    NaN         NaN          NaN          NaN       UNDER         152         253          NaN     UNDER %      0.175115      0.291475          NaN
+3  NCAAB 2024-2025 Regular Season  401714908 2024-11-04       Kentucky Wildcats  103          161.5           -21.5          161.5              -2800                     91.5               1                                      1                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              1          NaN          NaN          NaN      NaN    NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+4  NCAAB 2024-2025 Regular Season  401711682 2024-11-06         Lipscomb Bisons   60          159.5            16.0          160.0               +750                     72.0               0                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN      NaN    NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+
+Last 5 Rows Preview:
+         BIGDATABALL\nDATASET    GAME-ID       DATE                      TEAM   F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43  r=  N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53 Unnamed: 54 Unnamed: 55  Unnamed: 56
+863  NCAAB 2025 March Madness  401758622 2025-03-31  Washington State Cougars  82          158.5             2.5          159.5               +130                     78.5               0                                      1                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              1          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+864  NCAAB 2025 March Madness  401746081 2025-04-05            Florida Gators  79          160.5            -2.5          158.5               -155                     80.5               1                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+865  NCAAB 2025 March Madness  401746081 2025-04-05             Auburn Tigers  73          160.5             2.5          158.5               +130                     78.0               0                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+866            NCAAB 2025 NIT  401758636 2025-04-06      Nebraska Cornhuskers  77          158.5            -3.5          160.5               -192                     82.0               1                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+867            NCAAB 2025 NIT  401758636 2025-04-06               UCF Knights  66          158.5             3.5          160.5               +160                     78.5               0                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+
+Basic Statistics:
+            GAME-ID                           DATE           F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43       r=     N=  N2(games)=  Unnamed: 47  Unnamed: 48  Unnamed: 52  Unnamed: 56
+count  8.680000e+02                            868  868.000000     844.000000      868.000000     868.000000               868.000000      868.000000                              868.00000                              868.000000          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0     2.000000     2.000000          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0     868.000000      868.00000          0.0          0.0          0.0  1.00000    1.0         1.0          0.0          0.0          0.0          1.0
+mean   4.017191e+08  2025-01-13 22:30:24.884792832   82.004608     161.924171        0.000000     162.387097                81.193548        0.500000                                0.53341                                0.208525          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN   162.155634   160.750000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500000        0.53341          NaN          NaN          NaN  0.23324  868.0       434.0          NaN          NaN          NaN        139.0
+min    4.017002e+08            2024-11-04 00:00:00   44.000000     -13.500000      -42.500000     158.000000                58.500000        0.000000                                0.00000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN   161.924171   160.500000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000        0.00000          NaN          NaN          NaN  0.23324  868.0       434.0          NaN          NaN          NaN        139.0
+25%    4.017084e+08            2024-12-07 00:00:00   74.000000     158.500000       -7.000000     159.000000                77.250000        0.000000                                0.00000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN   162.039902   160.625000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000        0.00000          NaN          NaN          NaN  0.23324  868.0       434.0          NaN          NaN          NaN        139.0
+50%    4.017206e+08            2025-01-16 00:00:00   82.000000     160.500000        0.000000     161.000000                81.500000        0.500000                                1.00000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN   162.155634   160.750000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500000        1.00000          NaN          NaN          NaN  0.23324  868.0       434.0          NaN          NaN          NaN        139.0
+75%    4.017246e+08            2025-02-19 00:00:00   90.000000     164.500000        7.000000     164.000000                85.000000        1.000000                                1.00000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN   162.271365   160.875000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000        1.00000          NaN          NaN          NaN  0.23324  868.0       434.0          NaN          NaN          NaN        139.0
+max    4.017586e+08            2025-04-06 00:00:00  121.000000     234.500000       42.500000     181.500000               102.000000        1.000000                                1.00000                                1.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN   162.387097   161.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000        1.00000          NaN          NaN          NaN  0.23324  868.0       434.0          NaN          NaN          NaN        139.0
+std    1.133355e+04                            NaN   12.691531      15.573883       12.497082       4.436783                 6.630650        0.500288                                0.49917                                0.406488          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN     0.327338     0.353553          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500288        0.49917          NaN          NaN          NaN      NaN    NaN         NaN          NaN          NaN          NaN          NaN
+
+Missing Values:
+OPENING TOTAL     24
+Unnamed: 13      868
+Unnamed: 14      868
+Unnamed: 15      868
+Unnamed: 16      868
+Unnamed: 17      868
+Unnamed: 18      868
+Unnamed: 19      868
+Unnamed: 20      868
+Unnamed: 21      868
+Unnamed: 22      868
+Unnamed: 23      868
+Unnamed: 24      866
+Unnamed: 25      866
+Unnamed: 26      868
+Unnamed: 27      868
+Unnamed: 28      868
+Unnamed: 29      868
+Unnamed: 30      868
+Unnamed: 31      868
+Unnamed: 32      868
+Unnamed: 33      868
+Unnamed: 34      868
+Unnamed: 35      868
+Unnamed: 36      868
+Unnamed: 37      868
+Unnamed: 38      868
+Unnamed: 41      868
+Unnamed: 42      868
+Unnamed: 43      868
+r=               867
+N=               867
+N2(games)=       867
+Unnamed: 47      868
+Unnamed: 48      868
+Unnamed: 49      866
+Unnamed: 50      865
+Unnamed: 51      865
+Unnamed: 52      868
+Unnamed: 53      866
+Unnamed: 54      865
+Unnamed: 55      865
+Unnamed: 56      867
+
+Unique Value Counts for Key Columns:
+  BIGDATABALL
+DATASET: 3 unique values
+    Values: ['NCAAB 2024-2025 Regular Season', 'NCAAB 2025 March Madness', 'NCAAB 2025 NIT']
+  TEAM: 203 unique values
+  OPENING TOTAL: 35 unique values
+  CLOSING TOTAL: 39 unique values
+  CLOSING
+MONEYLINE: 191 unique values
+  Team W/L (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Team Over/Under Proj Team Total (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Team ML + Opp Team Over Win/Loss (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Unnamed: 13: 0 unique values
+  Unnamed: 14: 0 unique values
+  Unnamed: 15: 0 unique values
+  Unnamed: 16: 0 unique values
+  Unnamed: 17: 0 unique values
+  Unnamed: 18: 0 unique values
+  Unnamed: 19: 0 unique values
+  Unnamed: 20: 0 unique values
+  Unnamed: 21: 0 unique values
+  Unnamed: 22: 0 unique values
+  Unnamed: 23: 0 unique values
+  Unnamed: 24: 2 unique values
+    Values: [np.float64(161.92417061611374), np.float64(162.38709677419354)]
+  Unnamed: 25: 2 unique values
+    Values: [np.float64(160.5), np.float64(161.0)]
+  Unnamed: 26: 0 unique values
+  Unnamed: 27: 0 unique values
+  Unnamed: 28: 0 unique values
+  Unnamed: 29: 0 unique values
+  Unnamed: 30: 0 unique values
+  Unnamed: 31: 0 unique values
+  Unnamed: 32: 0 unique values
+  Unnamed: 33: 0 unique values
+  Unnamed: 34: 0 unique values
+  Unnamed: 35: 0 unique values
+  Unnamed: 36: 0 unique values
+  Unnamed: 37: 0 unique values
+  Unnamed: 38: 0 unique values
+  Clean K (W/L): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Clean L (o/u): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Unnamed: 41: 0 unique values
+  Unnamed: 42: 0 unique values
+  Unnamed: 43: 0 unique values
+  r=: 1 unique values
+    Values: [np.float64(0.23324017933201976)]
+  N=: 1 unique values
+    Values: [np.float64(868.0)]
+  N2(games)=: 1 unique values
+    Values: [np.float64(434.0)]
+  Unnamed: 47: 0 unique values
+  Unnamed: 48: 0 unique values
+  Unnamed: 49: 2 unique values
+    Values: ['OVER', 'UNDER']
+  Unnamed: 50: 3 unique values
+    Values: ['AN=1 (WIN)', 282, 152]
+  Unnamed: 51: 3 unique values
+    Values: ['AN=0(LOSS)', 181, 253]
+  Unnamed: 52: 0 unique values
+  Unnamed: 53: 2 unique values
+    Values: ['OVER %', 'UNDER %']
+  Unnamed: 54: 3 unique values
+    Values: ['AN=1 (WIN) %', 0.3248847926267281, 0.17511520737327188]
+  Unnamed: 55: 3 unique values
+    Values: ['AN=0(LOSS) %', 0.20852534562211983, 0.29147465437788017]
+  Unnamed: 56: 1 unique values
+    Values: [np.float64(139.0)]
+
+================================================================================
+
+
+================================================================================
+SHEET #7: -1 to -5.5 o158 or higher
+================================================================================
+
+Dimensions: 382 rows ╫ 57 columns
+
+Column Names (57 total):
+  - BIGDATABALL
+DATASET
+  - GAME-ID
+  - DATE
+  - TEAM
+  - F
+  - OPENING TOTAL
+  - CLOSING SPREAD
+  - CLOSING TOTAL
+  - CLOSING
+MONEYLINE
+  - PROJ TEAM TOTAL (CLOSE)
+  - Team W/L (1/0)
+  - Team Over/Under Proj Team Total (1/0)
+  - Team ML + Opp Team Over Win/Loss (1/0)
+  - Unnamed: 13
+  - Unnamed: 14
+  - Unnamed: 15
+  - Unnamed: 16
+  - Unnamed: 17
+  - Unnamed: 18
+  - Unnamed: 19
+  - Unnamed: 20
+  - Unnamed: 21
+  - Unnamed: 22
+  - Unnamed: 23
+  - Unnamed: 24
+  - Unnamed: 25
+  - Unnamed: 26
+  - Unnamed: 27
+  - Unnamed: 28
+  - Unnamed: 29
+  - Unnamed: 30
+  - Unnamed: 31
+  - Unnamed: 32
+  - Unnamed: 33
+  - Unnamed: 34
+  - Unnamed: 35
+  - Unnamed: 36
+  - Unnamed: 37
+  - Unnamed: 38
+  - Clean K (W/L)
+  - Clean L (o/u)
+  - Unnamed: 41
+  - Unnamed: 42
+  - Unnamed: 43
+  - r=
+  - N=
+  - N2(games)=
+  - Unnamed: 47
+  - Unnamed: 48
+  - Unnamed: 49
+  - Unnamed: 50
+  - Unnamed: 51
+  - Unnamed: 52
+  - Unnamed: 53
+  - Unnamed: 54
+  - Unnamed: 55
+  - Unnamed: 56
+
+Data Types:
+  BIGDATABALL
+DATASET: object
+  GAME-ID: int64
+  DATE: datetime64[ns]
+  TEAM: object
+  F: int64
+  OPENING TOTAL: float64
+  CLOSING SPREAD: float64
+  CLOSING TOTAL: float64
+  CLOSING
+MONEYLINE: object
+  PROJ TEAM TOTAL (CLOSE): float64
+  Team W/L (1/0): int64
+  Team Over/Under Proj Team Total (1/0): int64
+  Team ML + Opp Team Over Win/Loss (1/0): int64
+  Unnamed: 13: float64
+  Unnamed: 14: float64
+  Unnamed: 15: float64
+  Unnamed: 16: float64
+  Unnamed: 17: float64
+  Unnamed: 18: float64
+  Unnamed: 19: float64
+  Unnamed: 20: float64
+  Unnamed: 21: float64
+  Unnamed: 22: float64
+  Unnamed: 23: float64
+  Unnamed: 24: float64
+  Unnamed: 25: float64
+  Unnamed: 26: float64
+  Unnamed: 27: float64
+  Unnamed: 28: float64
+  Unnamed: 29: float64
+  Unnamed: 30: float64
+  Unnamed: 31: float64
+  Unnamed: 32: float64
+  Unnamed: 33: float64
+  Unnamed: 34: float64
+  Unnamed: 35: float64
+  Unnamed: 36: float64
+  Unnamed: 37: float64
+  Unnamed: 38: float64
+  Clean K (W/L): int64
+  Clean L (o/u): int64
+  Unnamed: 41: float64
+  Unnamed: 42: float64
+  Unnamed: 43: float64
+  r=: float64
+  N=: float64
+  N2(games)=: float64
+  Unnamed: 47: float64
+  Unnamed: 48: float64
+  Unnamed: 49: object
+  Unnamed: 50: object
+  Unnamed: 51: object
+  Unnamed: 52: float64
+  Unnamed: 53: object
+  Unnamed: 54: object
+  Unnamed: 55: object
+  Unnamed: 56: float64
+
+First 5 Rows Preview:
+             BIGDATABALL\nDATASET    GAME-ID       DATE                         TEAM   F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43        r=     N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53   Unnamed: 54   Unnamed: 55  Unnamed: 56
+0  NCAAB 2024-2025 Regular Season  401721670 2024-11-08             Samford Bulldogs  86          165.5            -2.0          166.5               -135                    84.25               0                                      1                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              1          NaN          NaN          NaN  0.300079  382.0       191.0          NaN          NaN         NaN  AN=1 (WIN)  AN=0(LOSS)          NaN         NaN  AN=1 (WIN) %  AN=0(LOSS) %          NaN
+1  NCAAB 2024-2025 Regular Season  401721670 2024-11-08              Cornell Big Red  88          165.5             2.0          166.5               +114                    82.25               1                                      1                                       1          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              1          NaN          NaN          NaN       NaN    NaN         NaN          NaN          NaN        OVER         134          77          NaN      OVER %      0.350785      0.201571        148.0
+2  NCAAB 2024-2025 Regular Season  401711703 2024-11-08  Western Carolina Catamounts  54          157.5             4.5          159.0               +152                    77.25               0                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN       NaN    NaN         NaN          NaN          NaN       UNDER          57         114          NaN     UNDER %      0.149215      0.298429          NaN
+3  NCAAB 2024-2025 Regular Season  401711703 2024-11-08     Queens University Royals  67          157.5            -4.5          159.0               -192                    81.75               1                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN       NaN    NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+4  NCAAB 2024-2025 Regular Season  401722561 2024-11-08              Furman Paladins  76          156.5             3.5          160.5               +135                    78.50               1                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN       NaN    NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN          NaN
+
+Last 5 Rows Preview:
+         BIGDATABALL\nDATASET    GAME-ID       DATE                      TEAM   F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43  r=  N=  N2(games)=  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53 Unnamed: 54 Unnamed: 55  Unnamed: 56
+377  NCAAB 2025 March Madness  401758622 2025-03-31  Washington State Cougars  82          158.5             2.5          159.5               +130                     78.5               0                                      1                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              1          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+378  NCAAB 2025 March Madness  401746081 2025-04-05            Florida Gators  79          160.5            -2.5          158.5               -155                     80.5               1                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+379  NCAAB 2025 March Madness  401746081 2025-04-05             Auburn Tigers  73          160.5             2.5          158.5               +130                     78.0               0                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+380            NCAAB 2025 NIT  401758636 2025-04-06      Nebraska Cornhuskers  77          158.5            -3.5          160.5               -192                     82.0               1                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              1              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+381            NCAAB 2025 NIT  401758636 2025-04-06               UCF Knights  66          158.5             3.5          160.5               +160                     78.5               0                                      0                                       0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN              0              0          NaN          NaN          NaN NaN NaN         NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN          NaN
+
+Basic Statistics:
+            GAME-ID                           DATE           F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42  Unnamed: 43        r=     N=  N2(games)=  Unnamed: 47  Unnamed: 48  Unnamed: 52  Unnamed: 56
+count  3.820000e+02                            382  382.000000     374.000000      382.000000     382.000000               382.000000      382.000000                             382.000000                              382.000000          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0     382.000000     382.000000          0.0          0.0          0.0  1.000000    1.0         1.0          0.0          0.0          0.0          1.0
+mean   4.017195e+08  2025-01-23 21:44:17.591622912   82.204188     161.200535        0.000000     162.722513                81.361257        0.500000                               0.552356                                0.201571          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500000       0.552356          NaN          NaN          NaN  0.300079  382.0       191.0          NaN          NaN          NaN        148.0
+min    4.017002e+08            2024-11-08 00:00:00   49.000000     -13.500000       -5.500000     158.000000                76.250000        0.000000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN          NaN  0.300079  382.0       191.0          NaN          NaN          NaN        148.0
+25%    4.017084e+08            2025-01-04 00:00:00   75.000000     158.500000       -3.500000     159.125000                79.000000        0.000000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN          NaN  0.300079  382.0       191.0          NaN          NaN          NaN        148.0
+50%    4.017208e+08            2025-02-01 00:00:00   82.000000     161.500000        0.000000     161.500000                81.250000        0.500000                               1.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500000       1.000000          NaN          NaN          NaN  0.300079  382.0       191.0          NaN          NaN          NaN        148.0
+75%    4.017245e+08            2025-02-22 00:00:00   89.000000     164.500000        3.500000     164.500000                83.000000        1.000000                               1.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN          NaN  0.300079  382.0       191.0          NaN          NaN          NaN        148.0
+max    4.017586e+08            2025-04-06 00:00:00  119.000000     228.500000        5.500000     180.500000                92.000000        1.000000                               1.000000                                1.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN          NaN  0.300079  382.0       191.0          NaN          NaN          NaN        148.0
+std    1.219845e+04                            NaN   11.180701      19.921189        3.616273       4.707058                 2.967904        0.500656                               0.497903                                0.401699          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500656       0.497903          NaN          NaN          NaN       NaN    NaN         NaN          NaN          NaN          NaN          NaN
+
+Missing Values:
+OPENING TOTAL      8
+Unnamed: 13      382
+Unnamed: 14      382
+Unnamed: 15      382
+Unnamed: 16      382
+Unnamed: 17      382
+Unnamed: 18      382
+Unnamed: 19      382
+Unnamed: 20      382
+Unnamed: 21      382
+Unnamed: 22      382
+Unnamed: 23      382
+Unnamed: 24      382
+Unnamed: 25      382
+Unnamed: 26      382
+Unnamed: 27      382
+Unnamed: 28      382
+Unnamed: 29      382
+Unnamed: 30      382
+Unnamed: 31      382
+Unnamed: 32      382
+Unnamed: 33      382
+Unnamed: 34      382
+Unnamed: 35      382
+Unnamed: 36      382
+Unnamed: 37      382
+Unnamed: 38      382
+Unnamed: 41      382
+Unnamed: 42      382
+Unnamed: 43      382
+r=               381
+N=               381
+N2(games)=       381
+Unnamed: 47      382
+Unnamed: 48      382
+Unnamed: 49      380
+Unnamed: 50      379
+Unnamed: 51      379
+Unnamed: 52      382
+Unnamed: 53      380
+Unnamed: 54      379
+Unnamed: 55      379
+Unnamed: 56      381
+
+Unique Value Counts for Key Columns:
+  BIGDATABALL
+DATASET: 3 unique values
+    Values: ['NCAAB 2024-2025 Regular Season', 'NCAAB 2025 March Madness', 'NCAAB 2025 NIT']
+  TEAM: 142 unique values
+  OPENING TOTAL: 30 unique values
+  CLOSING SPREAD: 20 unique values
+  CLOSING TOTAL: 34 unique values
+  CLOSING
+MONEYLINE: 64 unique values
+  Team W/L (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Team Over/Under Proj Team Total (1/0): 2 unique values
+    Values: [np.int64(1), np.int64(0)]
+  Team ML + Opp Team Over Win/Loss (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Unnamed: 13: 0 unique values
+  Unnamed: 14: 0 unique values
+  Unnamed: 15: 0 unique values
+  Unnamed: 16: 0 unique values
+  Unnamed: 17: 0 unique values
+  Unnamed: 18: 0 unique values
+  Unnamed: 19: 0 unique values
+  Unnamed: 20: 0 unique values
+  Unnamed: 21: 0 unique values
+  Unnamed: 22: 0 unique values
+  Unnamed: 23: 0 unique values
+  Unnamed: 24: 0 unique values
+  Unnamed: 25: 0 unique values
+  Unnamed: 26: 0 unique values
+  Unnamed: 27: 0 unique values
+  Unnamed: 28: 0 unique values
+  Unnamed: 29: 0 unique values
+  Unnamed: 30: 0 unique values
+  Unnamed: 31: 0 unique values
+  Unnamed: 32: 0 unique values
+  Unnamed: 33: 0 unique values
+  Unnamed: 34: 0 unique values
+  Unnamed: 35: 0 unique values
+  Unnamed: 36: 0 unique values
+  Unnamed: 37: 0 unique values
+  Unnamed: 38: 0 unique values
+  Clean K (W/L): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Clean L (o/u): 2 unique values
+    Values: [np.int64(1), np.int64(0)]
+  Unnamed: 41: 0 unique values
+  Unnamed: 42: 0 unique values
+  Unnamed: 43: 0 unique values
+  r=: 1 unique values
+    Values: [np.float64(0.30007897854553056)]
+  N=: 1 unique values
+    Values: [np.float64(382.0)]
+  N2(games)=: 1 unique values
+    Values: [np.float64(191.0)]
+  Unnamed: 47: 0 unique values
+  Unnamed: 48: 0 unique values
+  Unnamed: 49: 2 unique values
+    Values: ['OVER', 'UNDER']
+  Unnamed: 50: 3 unique values
+    Values: ['AN=1 (WIN)', 134, 57]
+  Unnamed: 51: 3 unique values
+    Values: ['AN=0(LOSS)', 77, 114]
+  Unnamed: 52: 0 unique values
+  Unnamed: 53: 2 unique values
+    Values: ['OVER %', 'UNDER %']
+  Unnamed: 54: 3 unique values
+    Values: ['AN=1 (WIN) %', 0.3507853403141361, 0.14921465968586387]
+  Unnamed: 55: 3 unique values
+    Values: ['AN=0(LOSS) %', 0.20157068062827224, 0.29842931937172773]
+  Unnamed: 56: 1 unique values
+    Values: [np.float64(148.0)]
+
+================================================================================
+
+
+================================================================================
+SHEET #8: 2024-25-NCAAB-TEAM (3)
+================================================================================
+
+Dimensions: 12588 rows ╫ 56 columns
+
+Column Names (56 total):
+  - BIGDATABALL
+DATASET
+  - GAME-ID
+  - DATE
+  - TEAM
+  - F
+  - OPENING TOTAL
+  - CLOSING SPREAD
+  - CLOSING TOTAL
+  - CLOSING
+MONEYLINE
+  - PROJ TEAM TOTAL (CLOSE)
+  - Team W/L (1/0)
+  - Team Over/Under Proj Team Total (1/0)
+  - Team ML + Opp Team Over Win/Loss (1/0)
+  - Unnamed: 13
+  - Unnamed: 14
+  - Unnamed: 15
+  - Unnamed: 16
+  - Unnamed: 17
+  - Unnamed: 18
+  - Unnamed: 19
+  - Unnamed: 20
+  - Unnamed: 21
+  - Unnamed: 22
+  - Unnamed: 23
+  - Unnamed: 24
+  - Unnamed: 25
+  - Unnamed: 26
+  - Unnamed: 27
+  - Unnamed: 28
+  - Unnamed: 29
+  - Unnamed: 30
+  - Unnamed: 31
+  - Unnamed: 32
+  - Unnamed: 33
+  - Unnamed: 34
+  - Unnamed: 35
+  - Unnamed: 36
+  - Unnamed: 37
+  - Unnamed: 38
+  - Clean K (W/L)
+  - Clean L (o/u)
+  - Unnamed: 41
+  - Unnamed: 42
+  - Unnamed: 43
+  - r=
+  - Unnamed: 45
+  - Unnamed: 46
+  - Unnamed: 47
+  - Unnamed: 48
+  - Unnamed: 49
+  - Unnamed: 50
+  - Unnamed: 51
+  - Unnamed: 52
+  - Unnamed: 53
+  - Unnamed: 54
+  - Unnamed: 55
+
+Data Types:
+  BIGDATABALL
+DATASET: object
+  GAME-ID: int64
+  DATE: datetime64[ns]
+  TEAM: object
+  F: int64
+  OPENING TOTAL: float64
+  CLOSING SPREAD: float64
+  CLOSING TOTAL: float64
+  CLOSING
+MONEYLINE: object
+  PROJ TEAM TOTAL (CLOSE): float64
+  Team W/L (1/0): int64
+  Team Over/Under Proj Team Total (1/0): float64
+  Team ML + Opp Team Over Win/Loss (1/0): float64
+  Unnamed: 13: float64
+  Unnamed: 14: float64
+  Unnamed: 15: float64
+  Unnamed: 16: float64
+  Unnamed: 17: float64
+  Unnamed: 18: float64
+  Unnamed: 19: float64
+  Unnamed: 20: float64
+  Unnamed: 21: float64
+  Unnamed: 22: float64
+  Unnamed: 23: float64
+  Unnamed: 24: float64
+  Unnamed: 25: float64
+  Unnamed: 26: float64
+  Unnamed: 27: float64
+  Unnamed: 28: float64
+  Unnamed: 29: float64
+  Unnamed: 30: float64
+  Unnamed: 31: float64
+  Unnamed: 32: float64
+  Unnamed: 33: float64
+  Unnamed: 34: float64
+  Unnamed: 35: float64
+  Unnamed: 36: float64
+  Unnamed: 37: float64
+  Unnamed: 38: float64
+  Clean K (W/L): float64
+  Clean L (o/u): float64
+  Unnamed: 41: float64
+  Unnamed: 42: float64
+  Unnamed: 43: object
+  r=: float64
+  Unnamed: 45: float64
+  Unnamed: 46: float64
+  Unnamed: 47: float64
+  Unnamed: 48: float64
+  Unnamed: 49: object
+  Unnamed: 50: object
+  Unnamed: 51: object
+  Unnamed: 52: float64
+  Unnamed: 53: object
+  Unnamed: 54: object
+  Unnamed: 55: object
+
+First 5 Rows Preview:
+             BIGDATABALL\nDATASET    GAME-ID       DATE                    TEAM    F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42 Unnamed: 43        r=  Unnamed: 45  Unnamed: 46  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53   Unnamed: 54   Unnamed: 55
+0  NCAAB 2024-2025 Regular Season  401706962 2024-11-04            Howard Bison   57          152.5            28.5          156.5              +2200                     64.0               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN          r=  0.279891          NaN          NaN          NaN          NaN         NaN  AN=1 (WIN)  AN=0(LOSS)          NaN         NaN  AN=1 (WIN) %  AN=0(LOSS) %
+1  NCAAB 2024-2025 Regular Season  401706962 2024-11-04         Kansas Jayhawks   87          152.5           -28.5          156.5              -8000                     92.5               1                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            0.0          NaN          NaN         NaN       NaN          NaN          NaN          NaN          NaN        OVER        3698        2085          NaN      OVER %       0.32084      0.180895
+2  NCAAB 2024-2025 Regular Season  401719228 2024-11-04  UNC Asheville Bulldogs   54          162.5            28.5          163.5              +3000                     67.5               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN         NaN       NaN          NaN          NaN          NaN          NaN       UNDER        2065        3678          NaN     UNDER %       0.17916      0.319105
+3  NCAAB 2024-2025 Regular Season  401719228 2024-11-04    Alabama Crimson Tide  110          162.5           -28.5          163.5             -10000                     96.0               1                                    1.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            1.0          NaN          NaN         NaN       NaN          NaN          NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN
+4  NCAAB 2024-2025 Regular Season  401706926 2024-11-04    Jackson State Tigers   40          136.5            36.5          136.5              +2000                     50.0               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN         NaN       NaN          NaN          NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN           NaN           NaN
+
+Last 5 Rows Preview:
+           BIGDATABALL\nDATASET    GAME-ID       DATE                  TEAM   F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL CLOSING\nMONEYLINE  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42 Unnamed: 43  r=  Unnamed: 45  Unnamed: 46  Unnamed: 47  Unnamed: 48 Unnamed: 49 Unnamed: 50 Unnamed: 51  Unnamed: 52 Unnamed: 53 Unnamed: 54 Unnamed: 55
+12583  NCAAB 2025 March Madness  401746080 2025-04-05      Duke Blue Devils  67          136.5            -4.5          137.5               -258                    71.00               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN         NaN NaN          NaN          NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN
+12584            NCAAB 2025 NIT  401758636 2025-04-06  Nebraska Cornhuskers  77          158.5            -3.5          160.5               -192                    82.00               1                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            0.0          NaN          NaN         NaN NaN          NaN          NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN
+12585            NCAAB 2025 NIT  401758636 2025-04-06           UCF Knights  66          158.5             3.5          160.5               +160                    78.50               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN         NaN NaN          NaN          NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN
+12586  NCAAB 2025 March Madness  401746082 2025-04-07        Florida Gators  65          140.5            -1.0          140.5               -118                    70.75               1                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            1.0            0.0          NaN          NaN         NaN NaN          NaN          NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN
+12587  NCAAB 2025 March Madness  401746082 2025-04-07       Houston Cougars  63          140.5             1.0          140.5               -102                    69.75               0                                    0.0                                     0.0          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN            0.0            0.0          NaN          NaN         NaN NaN          NaN          NaN          NaN          NaN         NaN         NaN         NaN          NaN         NaN         NaN         NaN
+
+Basic Statistics:
+            GAME-ID                           DATE             F  OPENING TOTAL  CLOSING SPREAD  CLOSING TOTAL  PROJ TEAM TOTAL (CLOSE)  Team W/L (1/0)  Team Over/Under Proj Team Total (1/0)  Team ML + Opp Team Over Win/Loss (1/0)  Unnamed: 13  Unnamed: 14  Unnamed: 15  Unnamed: 16  Unnamed: 17  Unnamed: 18  Unnamed: 19  Unnamed: 20  Unnamed: 21  Unnamed: 22  Unnamed: 23  Unnamed: 24  Unnamed: 25  Unnamed: 26  Unnamed: 27  Unnamed: 28  Unnamed: 29  Unnamed: 30  Unnamed: 31  Unnamed: 32  Unnamed: 33  Unnamed: 34  Unnamed: 35  Unnamed: 36  Unnamed: 37  Unnamed: 38  Clean K (W/L)  Clean L (o/u)  Unnamed: 41  Unnamed: 42        r=  Unnamed: 45  Unnamed: 46  Unnamed: 47  Unnamed: 48  Unnamed: 52
+count  1.258800e+04                          12588  12588.000000   10890.000000    11524.000000   11525.000000             11526.000000     12588.00000                           11526.000000                            11516.000000          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0          0.0   11526.000000   11526.000000          0.0          0.0  1.000000          0.0          0.0          0.0          0.0          0.0
+mean   4.017199e+08  2025-01-08 04:38:12.469018112     73.171036     145.870615        0.001475     144.960000                72.466814         0.50000                               0.501735                                0.180792          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500000       0.501735          NaN          NaN  0.279891          NaN          NaN          NaN          NaN          NaN
+min    4.017002e+08            2024-11-04 00:00:00     19.000000     -17.500000      -49.500000     116.500000                 0.000000         0.00000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN  0.279891          NaN          NaN          NaN          NaN          NaN
+25%    4.017144e+08            2024-12-02 00:00:00     64.000000     139.500000       -6.500000     139.000000                68.000000         0.00000                               0.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.000000       0.000000          NaN          NaN  0.279891          NaN          NaN          NaN          NaN          NaN
+50%    4.017211e+08            2025-01-11 00:00:00     73.000000     145.500000        1.000000     144.500000                72.000000         0.50000                               1.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500000       1.000000          NaN          NaN  0.279891          NaN          NaN          NaN          NaN          NaN
+75%    4.017248e+08            2025-02-12 00:00:00     81.000000     150.500000        6.500000     150.500000                76.750000         1.00000                               1.000000                                0.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN  0.279891          NaN          NaN          NaN          NaN          NaN
+max    4.017601e+08            2025-04-07 00:00:00    143.000000     238.500000       49.500000     181.500000               102.000000         1.00000                               1.000000                                1.000000          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       1.000000       1.000000          NaN          NaN  0.279891          NaN          NaN          NaN          NaN          NaN
+std    1.042494e+04                            NaN     13.486293      15.221034       10.798153       8.865369                 7.050019         0.50002                               0.500019                                0.384862          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN          NaN       0.500022       0.500019          NaN          NaN       NaN          NaN          NaN          NaN          NaN          NaN
+
+Missing Values:
+OPENING TOTAL                              1698
+CLOSING SPREAD                             1064
+CLOSING TOTAL                              1063
+CLOSING\nMONEYLINE                          307
+PROJ TEAM TOTAL (CLOSE)                    1062
+Team Over/Under Proj Team Total (1/0)      1062
+Team ML + Opp Team Over Win/Loss (1/0)     1072
+Unnamed: 13                               12588
+Unnamed: 14                               12588
+Unnamed: 15                               12588
+Unnamed: 16                               12588
+Unnamed: 17                               12588
+Unnamed: 18                               12588
+Unnamed: 19                               12588
+Unnamed: 20                               12588
+Unnamed: 21                               12588
+Unnamed: 22                               12588
+Unnamed: 23                               12588
+Unnamed: 24                               12588
+Unnamed: 25                               12588
+Unnamed: 26                               12588
+Unnamed: 27                               12588
+Unnamed: 28                               12588
+Unnamed: 29                               12588
+Unnamed: 30                               12588
+Unnamed: 31                               12588
+Unnamed: 32                               12588
+Unnamed: 33                               12588
+Unnamed: 34                               12588
+Unnamed: 35                               12588
+Unnamed: 36                               12588
+Unnamed: 37                               12588
+Unnamed: 38                               12588
+Clean K (W/L)                              1062
+Clean L (o/u)                              1062
+Unnamed: 41                               12588
+Unnamed: 42                               12588
+Unnamed: 43                               12587
+r=                                        12587
+Unnamed: 45                               12588
+Unnamed: 46                               12588
+Unnamed: 47                               12588
+Unnamed: 48                               12588
+Unnamed: 49                               12585
+Unnamed: 50                               12584
+Unnamed: 51                               12585
+Unnamed: 52                               12588
+Unnamed: 53                               12584
+Unnamed: 54                               12585
+Unnamed: 55                               12585
+
+Unique Value Counts for Key Columns:
+  BIGDATABALL
+DATASET: 3 unique values
+    Values: ['NCAAB 2024-2025 Regular Season', 'NCAAB 2025 March Madness', 'NCAAB 2025 NIT']
+  TEAM: 705 unique values
+  CLOSING
+MONEYLINE: 291 unique values
+  Team W/L (1/0): 2 unique values
+    Values: [np.int64(0), np.int64(1)]
+  Team Over/Under Proj Team Total (1/0): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Team ML + Opp Team Over Win/Loss (1/0): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Unnamed: 13: 0 unique values
+  Unnamed: 14: 0 unique values
+  Unnamed: 15: 0 unique values
+  Unnamed: 16: 0 unique values
+  Unnamed: 17: 0 unique values
+  Unnamed: 18: 0 unique values
+  Unnamed: 19: 0 unique values
+  Unnamed: 20: 0 unique values
+  Unnamed: 21: 0 unique values
+  Unnamed: 22: 0 unique values
+  Unnamed: 23: 0 unique values
+  Unnamed: 24: 0 unique values
+  Unnamed: 25: 0 unique values
+  Unnamed: 26: 0 unique values
+  Unnamed: 27: 0 unique values
+  Unnamed: 28: 0 unique values
+  Unnamed: 29: 0 unique values
+  Unnamed: 30: 0 unique values
+  Unnamed: 31: 0 unique values
+  Unnamed: 32: 0 unique values
+  Unnamed: 33: 0 unique values
+  Unnamed: 34: 0 unique values
+  Unnamed: 35: 0 unique values
+  Unnamed: 36: 0 unique values
+  Unnamed: 37: 0 unique values
+  Unnamed: 38: 0 unique values
+  Clean K (W/L): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Clean L (o/u): 2 unique values
+    Values: [np.float64(0.0), np.float64(1.0)]
+  Unnamed: 41: 0 unique values
+  Unnamed: 42: 0 unique values
+  Unnamed: 43: 1 unique values
+    Values: ['r=']
+  r=: 1 unique values
+    Values: [np.float64(0.2798906322045698)]
+  Unnamed: 45: 0 unique values
+  Unnamed: 46: 0 unique values
+  Unnamed: 47: 0 unique values
+  Unnamed: 48: 0 unique values
+  Unnamed: 49: 3 unique values
+    Values: ['OVER', 'UNDER', 'N=']
+  Unnamed: 50: 4 unique values
+    Values: ['AN=1 (WIN)', 3698, 2065, 11526]
+  Unnamed: 51: 3 unique values
+    Values: ['AN=0(LOSS)', 2085, 3678]
+  Unnamed: 52: 0 unique values
+  Unnamed: 53: 4 unique values
+    Values: ['OVER %', 'UNDER %', 144.5, 144.96]
+  Unnamed: 54: 3 unique values
+    Values: ['AN=1 (WIN) %', 0.3208398403609231, 0.17916015963907686]
+  Unnamed: 55: 3 unique values
+    Values: ['AN=0(LOSS) %', 0.18089536699635606, 0.31910463300364394]
+
+================================================================================
+
+
+================================================================================
+SHEET #9: CONVERT DATE FORMAT
+================================================================================
+
+Dimensions: 7 rows ╫ 4 columns
+
+Column Names (4 total):
+  - BigDataball uses a double-digit, text date format (MM-DD-YYYY, ie. "04/15/2017") which is not recognized by Excel as a real date format.
+  - Unnamed: 1
+  - Unnamed: 2
+  - Unnamed: 3
+
+Data Types:
+  BigDataball uses a double-digit, text date format (MM-DD-YYYY, ie. "04/15/2017") which is not recognized by Excel as a real date format.: object
+  Unnamed: 1: object
+  Unnamed: 2: object
+  Unnamed: 3: object
+
+First 5 Rows Preview:
+  BigDataball uses a double-digit, text date format (MM-DD-YYYY, ie. "04/15/2017") which is not recognized by Excel as a real date format. Unnamed: 1 Unnamed: 2 Unnamed: 3
+0                                                                                                                                      NaN        NaN        NaN        NaN
+1                                                                               To convert BigDataBall dates to Excel dates or vice versa:        NaN        NaN        NaN
+2                                                                                         Just apply one the the appopriate formulas below        NaN        NaN        NaN
+3                                                                                                                                      NaN        NaN        NaN        NaN
+4                                                                                                                                      NaN        NaN        NaN        NaN
+
+Last 5 Rows Preview:
+  BigDataball uses a double-digit, text date format (MM-DD-YYYY, ie. "04/15/2017") which is not recognized by Excel as a real date format.                                        Unnamed: 1                                                                    Unnamed: 2                                                                    Unnamed: 3
+2                                                                                         Just apply one the the appopriate formulas below                                               NaN                                                                           NaN                                                                           NaN
+3                                                                                                                                      NaN                                               NaN                                                                           NaN                                                                           NaN
+4                                                                                                                                      NaN                                               NaN                                                                           NaN                                                                           NaN
+5                                                                                                                                      NaN  BIGDATABALL STANDARD \nDATE FORMAT\n(MM-DD-YYYY)  CONVERT FROM  \nBIGDATABALL DATE\nto EXCEL DATE \n(MM-DD-YYYY) to (M-D-YYYY)  CONVERT FROM  \nEXCEL DATE\nto BIGDATABALL DATE \n(M-D-YYYY) to (MM-DD-YYYY)
+6                                                                                                                                      NaN                                        04/17/2018                                                           2018-04-17 00:00:00                                                                    04/17/2018
+
+Basic Statistics:
+       BigDataball uses a double-digit, text date format (MM-DD-YYYY, ie. "04/15/2017") which is not recognized by Excel as a real date format.                                        Unnamed: 1                                                                    Unnamed: 2                                                                    Unnamed: 3
+count                                                                                                                                         2                                                 2                                                                             2                                                                             2
+unique                                                                                                                                        2                                                 2                                                                             2                                                                             2
+top                                                                                  To convert BigDataBall dates to Excel dates or vice versa:  BIGDATABALL STANDARD \nDATE FORMAT\n(MM-DD-YYYY)  CONVERT FROM  \nBIGDATABALL DATE\nto EXCEL DATE \n(MM-DD-YYYY) to (M-D-YYYY)  CONVERT FROM  \nEXCEL DATE\nto BIGDATABALL DATE \n(M-D-YYYY) to (MM-DD-YYYY)
+freq                                                                                                                                          1                                                 1                                                                             1                                                                             1
+
+Missing Values:
+BigDataball uses a double-digit, text date format (MM-DD-YYYY, ie. "04/15/2017") which is not recognized by Excel as a real date format.    5
+Unnamed: 1                                                                                                                                  5
+Unnamed: 2                                                                                                                                  5
+Unnamed: 3                                                                                                                                  5
+
+Unique Value Counts for Key Columns:
+  BigDataball uses a double-digit, text date format (MM-DD-YYYY, ie. "04/15/2017") which is not recognized by Excel as a real date format.: 2 unique values
+    Values: ['To convert BigDataBall dates to Excel dates or vice versa:', 'Just apply one the the appopriate formulas below']
+  Unnamed: 1: 2 unique values
+    Values: ['BIGDATABALL STANDARD \nDATE FORMAT\n(MM-DD-YYYY)', '04/17/2018']
+  Unnamed: 2: 2 unique values
+    Values: ['CONVERT FROM  \nBIGDATABALL DATE\nto EXCEL DATE \n(MM-DD-YYYY) to (M-D-YYYY)', datetime.datetime(2018, 4, 17, 0, 0)]
+  Unnamed: 3: 2 unique values
+    Values: ['CONVERT FROM  \nEXCEL DATE\nto BIGDATABALL DATE \n(M-D-YYYY) to (MM-DD-YYYY)', '04/17/2018']
+
+================================================================================
+
+
+================================================================================
+SHEET #10: METADATA
+================================================================================
+
+Dimensions: 43 rows ╫ 3 columns
+
+Column Names (3 total):
+  - CATEGORY
+  - SUB-CATEGORY
+  - DESCRIPTION
+
+Data Types:
+  CATEGORY: object
+  SUB-CATEGORY: object
+  DESCRIPTION: object
+
+First 5 Rows Preview:
+            CATEGORY            SUB-CATEGORY                                          DESCRIPTION
+0  GAME\nINFORMATION                 DATASET                      The dataset the game belongs to
+1                NaN                 GAME-ID                                   Game-id at NBA.com
+2                NaN                    DATE                                     Date of the game
+3                NaN                    TEAM                                            Team name
+4                NaN  ASSOCIATION & DIVISION  The association & division information for the team
+
+Last 5 Rows Preview:
+   CATEGORY         SUB-CATEGORY                             DESCRIPTION
+38      NaN  LINE MOVEMENTS (#3)                     Third line movement
+39      NaN         CLOSING ODDS               Closing odds with details
+40      NaN       CLOSING SPREAD       Closing spread  in numeric format
+41      NaN        CLOSING TOTAL  Closing total (O/U)  in numeric format
+42      NaN            MONEYLINE             Moneyline for the full game
+
+Basic Statistics:
+                 CATEGORY SUB-CATEGORY                      DESCRIPTION
+count                   4           43                               43
+unique                  4           43                               43
+top     GAME\nINFORMATION      DATASET  The dataset the game belongs to
+freq                    1            1                                1
+
+Missing Values:
+CATEGORY    39
+
+Unique Value Counts for Key Columns:
+  CATEGORY: 4 unique values
+    Values: ['GAME\nINFORMATION', 'TRADITIONAL\nSTATS', 'ADVANCED\nSTATS & STARTERS', 'ODDS']
+  SUB-CATEGORY: 43 unique values
+  DESCRIPTION: 43 unique values
+
+================================================================================
+
+
+================================================================================
+ANALYSIS COMPLETE
+================================================================================
